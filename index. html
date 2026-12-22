@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#0f4c5c" />
+  <meta name="description" content="مكتبة المناهج الدراسية للفرع المهني 2025 – وزارة التربية – المديرية العامة للتعليم المهني" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="المكتبة المهنية" />
+  <title>مكتبة المناهج المهنية 2025 | التعليم المهني – العراق</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef7f8',
+              100: '#d5ebee',
+              200: '#afd7de',
+              500: '#16697a',
+              600: '#0f4c5c',
+              700: '#0c3d4a',
+              800: '#092e38',
+              900: '#062027',
+            },
+            gold: {
+              100: '#fbf3d5',
+              400: '#d4af37',
+              500: '#c59b27',
+              600: '#a67f19',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --bg-page: #f6f8fa;
+      --bg-card: #ffffff;
+      --bg-elevated: #eef3f5;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-soft: #e2e8f0;
+      --accent: #0f4c5c;
+      --accent-soft: #e6f2f4;
+      --gold: #c59b27;
+      --font-scale: 1;
+    }
+    html[data-theme="dark"] {
+      --bg-page: #0b1120;
+      --bg-card: #131c31;
+      --bg-elevated: #1b2742;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border-soft: #23304d;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --gold: #fbbf24;
+    }
+    html[data-theme="sepia"] {
+      --bg-page: #f6f1e7;
+      --bg-card: #fcf9f2;
+      --bg-elevated: #ece3d2;
+      --text-main: #2d241b;
+      --text-muted: #645342;
+      --border-soft: #dfd3be;
+      --accent: #0f4c5c;
+      --accent-soft: #e3ebe8;
+      --gold: #b38616;
+    }
+    html {
+      font-size: calc(16px * var(--font-scale));
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Cairo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      transition: background-color 0.2s ease, color 0.2s ease;
+      overflow-x: hidden;
+    }
+    .surface {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+    }
+    .surface-muted {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-soft);
+    }
+    .text-muted { color: var(--text-muted); }
+    .accent-text { color: var(--accent); }
+    .accent-bg { background-color: var(--accent-soft); color: var(--accent); }
+    .hero-gradient {
+      background: linear-gradient(135deg, #062027 0%, #0f4c5c 52%, #16697a 100%);
+    }
+    .hero-pattern {
+      background-image: radial-gradient(rgba(255,255,255,0.12) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+    .card-hover {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px -10px rgba(15, 76, 92, 0.2);
+      border-color: var(--accent);
+    }
+    .badge-pdf { background: rgba(220, 38, 38, 0.1); color: #dc2626; }
+    .badge-docx { background: rgba(37, 99, 235, 0.12); color: #2563eb; }
+    html[data-theme="dark"] .badge-pdf { background: rgba(248, 113, 113, 0.18); color: #fca5a5; }
+    html[data-theme="dark"] .badge-docx { background: rgba(96, 165, 250, 0.2); color: #93c5fd; }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(100,116,139,0.35); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(100,116,139,0.55); }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in { animation: fadeIn 0.22s ease-out; }
+
+    /* Hide scrollbar for horizontal chips */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 surface border-t-0 border-x-0 backdrop-blur-md bg-opacity-95">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <button id="brandBtn" type="button" class="flex items-center gap-2.5 text-right shrink-0 focus:outline-none">
+        <div class="w-10 h-10 rounded-xl hero-gradient flex items-center justify-center shadow-sm border border-amber-400/40 shrink-0">
+          <svg class="w-6 h-6 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+            <path d="M8 7h8"/>
+            <path d="M8 11h6"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="font-extrabold text-sm sm:text-base tracking-tight">المكتبة المهنية 2025</div>
+          <div class="text-[11px] text-muted hidden sm:block">وزارة التربية – التعليم المهني</div>
+        </div>
+      </button>
+
+      <!-- Desktop Nav -->
+      <nav id="desktopNav" class="hidden md:flex items-center gap-1" aria-label="التنقل الرئيسي">
+        <button type="button" data-nav="home" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-semibold transition">الرئيسية</button>
+        <button type="button" data-nav="branches" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-semibold transition">الفروع والأقسام</button>
+        <button type="button" data-nav="all" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-semibold transition">جميع الكتب</button>
+        <button type="button" data-nav="bookmarks" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-semibold transition flex items-center gap-1.5">
+          المفضلة <span id="navBookmarkCount" class="text-[11px] px-1.5 py-0.5 rounded-full accent-bg font-bold">0</span>
+        </button>
+        <button type="button" data-nav="history" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-semibold transition">السجل</button>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2">
+        <button id="quickSearchBtn" type="button" title="بحث سريع" class="p-2 rounded-xl surface-muted hover:opacity-90 transition flex items-center gap-2 text-sm">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="hidden lg:inline text-muted text-xs">بحث...</span>
+        </button>
+        <button id="themeQuickBtn" type="button" title="تغيير المظهر" class="p-2 rounded-xl surface-muted hover:opacity-90 transition">
+          <svg id="themeIcon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button id="openSettingsBtn" type="button" title="الإعدادات" class="p-2 rounded-xl surface-muted hover:opacity-90 transition flex items-center gap-1.5">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09c-.658.003-1.25.396-1.51 1Z"/></svg>
+          <span class="hidden sm:inline text-xs font-semibold">الإعدادات</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div class="md:hidden border-t border-[var(--border-soft)] px-3 py-1.5 flex items-center gap-1 overflow-x-auto no-scrollbar">
+      <button type="button" data-nav="home" class="nav-btn shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition">الرئيسية</button>
+      <button type="button" data-nav="branches" class="nav-btn shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition">الفروع</button>
+      <button type="button" data-nav="all" class="nav-btn shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition">جميع الكتب</button>
+      <button type="button" data-nav="bookmarks" class="nav-btn shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition">المفضلة (<span id="navBookmarkCountMob">0</span>)</button>
+      <button type="button" data-nav="history" class="nav-btn shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition">السجل</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6">
+    <!-- HOME VIEW -->
+    <section id="view-home" class="fade-in space-y-6">
+      <!-- Hero -->
+      <div class="relative overflow-hidden rounded-3xl hero-gradient text-white shadow-lg">
+        <div class="hero-pattern absolute inset-0 opacity-60"></div>
+        <div class="relative p-6 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="max-w-2xl space-y-3">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-amber-300/35 text-amber-200 text-xs font-semibold">
+              <span>جمهورية العراق</span>
+              <span class="opacity-60">•</span>
+              <span>المديرية العامة للتعليم المهني</span>
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-extrabold leading-snug">
+              مكتبة المناهج الدراسية للفرع المهني 2025
+            </h1>
+            <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+              منصة موحدة لتصفح ومعاينة وتحميل كافة الكتب والمناهج المقررة لجميع الفروع والأقسام والتخصصات المهنية بسهولة وسرعة على الهاتف والحاسوب.
+            </p>
+            <div class="pt-2 flex flex-wrap gap-2">
+              <div class="relative flex-1 min-w-[220px] max-w-md">
+                <input id="heroSearchInput" type="search" placeholder="ابحث عن كتاب، قسم، أو مادة (مثال: كهرباء، محاسبة، أمن سيبراني)..." class="w-full rounded-xl bg-white text-slate-900 placeholder-slate-500 pl-4 pr-10 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 shadow" />
+                <svg class="w-4 h-4 text-slate-500 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              </div>
+              <button id="heroSearchBtn" type="button" class="px-5 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm transition shadow">
+                بحث الآن
+              </button>
+              <a href="https://drive.google.com/drive/folders/1gTQ1gA0jjz2ljaLkCBrmgQKKJZKhKEgl" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm transition flex items-center gap-1.5">
+                المجلد الأصلي
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Stats Card -->
+          <div class="grid grid-cols-2 gap-3 shrink-0 lg:w-72">
+            <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-4 text-center">
+              <div id="statBooks" class="text-2xl sm:text-3xl font-extrabold text-amber-300">0</div>
+              <div class="text-xs text-slate-200 mt-1">إجمالي الكتب والملفات</div>
+            </div>
+            <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-4 text-center">
+              <div id="statBranches" class="text-2xl sm:text-3xl font-extrabold text-white">0</div>
+              <div class="text-xs text-slate-200 mt-1">فروع رئيسية</div>
+            </div>
+            <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-4 text-center">
+              <div id="statDepts" class="text-2xl sm:text-3xl font-extrabold text-white">0</div>
+              <div class="text-xs text-slate-200 mt-1">قسم وتخصص</div>
+            </div>
+            <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/15 p-4 text-center">
+              <div id="statBookmarks" class="text-2xl sm:text-3xl font-extrabold text-amber-300">0</div>
+              <div class="text-xs text-slate-200 mt-1">في المفضلة</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Continue Reading (only when history exists) -->
+      <div id="continueReadingSection" class="hidden space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-bold">متابعة القراءة</h2>
+          <button type="button" data-nav="history" class="text-xs font-semibold accent-text hover:underline">عرض السجل الكامل</button>
+        </div>
+        <div id="continueReadingList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+
+      <!-- Branches Grid -->
+      <div class="space-y-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-lg sm:text-xl font-bold">الفروع والمواد الرئيسية</h2>
+            <p class="text-xs sm:text-sm text-muted">اختر الفرع للوصول إلى الأقسام والمراحل الدراسية مباشرة</p>
+          </div>
+          <button type="button" data-nav="all" class="text-xs sm:text-sm font-semibold accent-text hover:underline shrink-0">عرض الكل</button>
+        </div>
+        <div id="homeBranchesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- BRANCHES DRILLDOWN VIEW -->
+    <section id="view-branches" class="hidden fade-in space-y-5">
+      <div id="branchBreadcrumb" class="flex flex-wrap items-center gap-2 text-sm surface rounded-2xl px-4 py-3"></div>
+      <div id="branchContentArea"></div>
+    </section>
+
+    <!-- ALL BOOKS & FILTER VIEW -->
+    <section id="view-all" class="hidden fade-in space-y-5">
+      <div class="surface rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-bold">تصفح وبحث جميع الكتب</h2>
+            <p id="resultsCounter" class="text-xs text-muted mt-0.5"></p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="resetFiltersBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold surface-muted hover:opacity-90 transition">إعادة ضبط الفلاتر</button>
+            <div class="inline-flex rounded-lg surface-muted p-0.5">
+              <button id="viewGridBtn" type="button" title="عرض شبكة" class="p-1.5 rounded-md transition">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              </button>
+              <button id="viewListBtn" type="button" title="عرض قائمة" class="p-1.5 rounded-md transition">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+          <div class="lg:col-span-2 relative">
+            <input id="filterSearch" type="search" placeholder="ابحث باسم الكتاب أو القسم أو المادة..." class="w-full rounded-xl surface-muted pl-3 pr-9 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)]" />
+            <svg class="w-4 h-4 text-muted absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </div>
+          <select id="filterBranch" class="rounded-xl surface-muted px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)]">
+            <option value="">كل الفروع</option>
+          </select>
+          <select id="filterDept" class="rounded-xl surface-muted px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)]">
+            <option value="">كل الأقسام</option>
+          </select>
+          <div class="flex gap-2">
+            <select id="filterStage" class="flex-1 rounded-xl surface-muted px-2.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)]">
+              <option value="">كل المراحل</option>
+              <option value="الأول">الأول</option>
+              <option value="الثاني">الثاني</option>
+              <option value="الثالث">الثالث</option>
+              <option value="عام">عام</option>
+            </select>
+            <select id="filterType" class="flex-1 rounded-xl surface-muted px-2.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)]">
+              <option value="">كل الأنواع</option>
+              <option value="علوم">علوم</option>
+              <option value="عملي">عملي</option>
+              <option value="رسم">رسم</option>
+              <option value="يونسكو">يونسكو</option>
+              <option value="عام">عام</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="booksContainer"></div>
+      <div id="loadMoreWrap" class="hidden text-center pt-2">
+        <button id="loadMoreBtn" type="button" class="px-6 py-2.5 rounded-xl hero-gradient text-white text-sm font-bold shadow hover:opacity-95 transition">
+          عرض المزيد من الكتب
+        </button>
+      </div>
+    </section>
+
+    <!-- BOOKMARKS VIEW -->
+    <section id="view-bookmarks" class="hidden fade-in space-y-5">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="text-xl font-bold">الكتب المحفوظة في المفضلة</h2>
+          <p class="text-xs text-muted mt-0.5">الوصول السريع إلى كتبك المفضلة المحفوظة على هذا الجهاز</p>
+        </div>
+        <button id="clearBookmarksPageBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-red-600 bg-red-500/10 hover:bg-red-500/20 transition">مسح المفضلة</button>
+      </div>
+      <div id="bookmarksContainer"></div>
+    </section>
+
+    <!-- HISTORY VIEW -->
+    <section id="view-history" class="hidden fade-in space-y-5">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="text-xl font-bold">سجل القراءة والمعاينة</h2>
+          <p class="text-xs text-muted mt-0.5">آخر الكتب التي فتحتها للمعاينة أو القراءة</p>
+        </div>
+        <button id="clearHistoryPageBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-red-600 bg-red-500/10 hover:bg-red-500/20 transition">مسح السجل</button>
+      </div>
+      <div id="historyContainer"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-[var(--border-soft)] py-5 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
+      <div>مكتبة المناهج المهنية 2025 – مستندة إلى المجلد العام للمديرية العامة للتعليم المهني / العراق</div>
+      <div class="flex items-center gap-3">
+        <a href="https://drive.google.com/drive/folders/1gTQ1gA0jjz2ljaLkCBrmgQKKJZKhKEgl" target="_blank" rel="noopener noreferrer" class="hover:underline accent-text font-semibold">فتح المجلد الأصلي على Google Drive</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Book Preview Modal -->
+  <div id="previewModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-2 sm:p-5" role="dialog" aria-modal="true" aria-labelledby="modalBookTitle">
+    <div id="previewDialog" class="surface rounded-2xl w-full max-w-5xl h-[92vh] flex flex-col overflow-hidden shadow-2xl">
+      <!-- Modal Header -->
+      <div class="px-4 py-3 border-b border-[var(--border-soft)] flex items-start justify-between gap-3 shrink-0">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h3 id="modalBookTitle" class="font-bold text-sm sm:text-base truncate"></h3>
+            <span id="modalFileBadge" class="text-[11px] font-bold px-2 py-0.5 rounded-md"></span>
+          </div>
+          <p id="modalBookMeta" class="text-xs text-muted mt-0.5"></p>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="modalFullscreenBtn" type="button" title="تكبير/تصغير" class="p-2 rounded-lg surface-muted hover:opacity-90 transition hidden sm:inline-flex">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </button>
+          <button id="closeModalBtn" type="button" title="إغلاق" class="p-2 rounded-lg surface-muted hover:bg-red-500/15 hover:text-red-500 transition">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Action Bar -->
+      <div class="px-4 py-2.5 surface-muted border-x-0 border-t-0 flex flex-wrap items-center gap-2 shrink-0">
+        <a id="modalDownloadBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl hero-gradient text-white text-xs font-bold flex items-center gap-1.5 hover:opacity-95 transition">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          تحميل مباشر
+        </a>
+        <a id="modalDriveBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl surface text-xs font-semibold flex items-center gap-1.5 hover:border-[var(--accent)] transition">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          فتح في Drive
+        </a>
+        <button id="modalBookmarkBtn" type="button" class="px-3.5 py-2 rounded-xl surface text-xs font-semibold flex items-center gap-1.5 hover:border-[var(--accent)] transition">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+          <span id="modalBookmarkLabel">إضافة للمفضلة</span>
+        </button>
+        <button id="modalCopyBtn" type="button" class="px-3.5 py-2 rounded-xl surface text-xs font-semibold flex items-center gap-1.5 hover:border-[var(--accent)] transition">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          نسخ الرابط
+        </button>
+      </div>
+
+      <!-- Iframe Container -->
+      <div class="relative flex-1 bg-slate-100 dark:bg-slate-900">
+        <div id="iframeLoader" class="absolute inset-0 flex flex-col items-center justify-center gap-3 text-muted p-6 text-center pointer-events-none">
+          <div class="w-9 h-9 rounded-full border-4 border-[var(--border-soft)] border-t-[var(--accent)] animate-spin"></div>
+          <div class="text-sm font-semibold">جاري تحميل معاينة الكتاب من Google Drive...</div>
+          <div class="text-xs max-w-sm">إذا لم تظهر المعاينة بسبب قيود المتصفح أو ضعف الإنترنت، استخدم زر «تحميل مباشر» أو «فتح في Drive» بالأعلى.</div>
+        </div>
+        <iframe id="modalIframe" class="relative z-10 w-full h-full border-0" allow="autoplay" title="معاينة الكتاب"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings Modal -->
+  <div id="settingsModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="surface rounded-2xl w-full max-w-lg max-h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="px-5 py-4 border-b border-[var(--border-soft)] flex items-center justify-between">
+        <h3 id="settingsTitle" class="font-bold text-base">الإعدادات والتخصيص</h3>
+        <button id="closeSettingsBtn" type="button" class="p-1.5 rounded-lg surface-muted hover:text-red-500 transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-5 overflow-y-auto text-sm">
+        <!-- Theme -->
+        <div class="space-y-2">
+          <div class="font-bold">مظهر التطبيق</div>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" data-set-theme="light" class="setting-theme-btn p-3 rounded-xl surface-muted font-semibold text-xs text-center border-2 border-transparent transition">فاتح</button>
+            <button type="button" data-set-theme="dark" class="setting-theme-btn p-3 rounded-xl surface-muted font-semibold text-xs text-center border-2 border-transparent transition">داكن</button>
+            <button type="button" data-set-theme="sepia" class="setting-theme-btn p-3 rounded-xl surface-muted font-semibold text-xs text-center border-2 border-transparent transition">دافئ (ورقي)</button>
+          </div>
+        </div>
+
+        <!-- Font size -->
+        <div class="space-y-2">
+          <div class="font-bold">حجم الخط</div>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" data-set-font="0.9" class="setting-font-btn p-2.5 rounded-xl surface-muted font-semibold text-xs border-2 border-transparent transition">صغير</button>
+            <button type="button" data-set-font="1" class="setting-font-btn p-2.5 rounded-xl surface-muted font-semibold text-sm border-2 border-transparent transition">متوسط</button>
+            <button type="button" data-set-font="1.12" class="setting-font-btn p-2.5 rounded-xl surface-muted font-semibold text-base border-2 border-transparent transition">كبير</button>
+          </div>
+        </div>
+
+        <!-- Default view -->
+        <div class="space-y-2">
+          <div class="font-bold">نمط عرض الكتب الافتراضي</div>
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" data-set-view="grid" class="setting-view-btn p-2.5 rounded-xl surface-muted font-semibold text-xs border-2 border-transparent transition">بطاقات (شبكة)</button>
+            <button type="button" data-set-view="list" class="setting-view-btn p-2.5 rounded-xl surface-muted font-semibold text-xs border-2 border-transparent transition">قائمة مدمجة</button>
+          </div>
+        </div>
+
+        <!-- Install note -->
+        <div class="rounded-xl surface-muted p-3.5 space-y-1.5 text-xs leading-relaxed">
+          <div class="font-bold text-sm">التثبيت كاختصار على الهاتف أو الحاسوب</div>
+          <p class="text-muted">يمكنك حفظ هذه الصفحة على الشاشة الرئيسية (من قائمة المتصفح: «إضافة إلى الشاشة الرئيسية» في الهاتف أو «تثبيت التطبيق / إنشاء اختصار» في الحاسوب). ملاحظة: تُفتح الكتب وتُحمّل مباشرة من Google Drive لذا يتطلب تصفحها اتصالاً بالإنترنت.</p>
+        </div>
+
+        <!-- Data Management -->
+        <div class="space-y-2 pt-1 border-t border-[var(--border-soft)]">
+          <div class="font-bold">إدارة البيانات المحلية</div>
+          <div class="flex flex-wrap gap-2">
+            <button id="settingsClearBookmarksBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold text-red-600 bg-red-500/10 hover:bg-red-500/20 transition">مسح المفضلة</button>
+            <button id="settingsClearHistoryBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold text-red-600 bg-red-500/10 hover:bg-red-500/20 transition">مسح سجل القراءة</button>
+            <a href="https://drive.google.com/drive/folders/1gTQ1gA0jjz2ljaLkCBrmgQKKJZKhKEgl" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl text-xs font-semibold accent-bg hover:opacity-90 transition">فتح مجلد Drive الأصلي</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- In-page Confirm Modal -->
+  <div id="confirmModal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
+    <div class="surface rounded-2xl w-full max-w-sm p-5 space-y-4 shadow-2xl">
+      <h4 id="confirmTitle" class="font-bold text-base">تأكيد الإجراء</h4>
+      <p id="confirmMessage" class="text-sm text-muted"></p>
+      <div class="flex items-center justify-end gap-2 pt-2">
+        <button id="confirmCancelBtn" type="button" class="px-4 py-2 rounded-xl surface-muted text-xs font-semibold">إلغاء</button>
+        <button id="confirmOkBtn" type="button" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold">تأكيد المسح</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[70] flex flex-col gap-2 pointer-events-none px-4 w-full max-w-sm"></div>
+
+  <script>
+    // Complete verified catalog from Google Drive
+    const BOOKS = [{"id":"1dQ3Jz_NTzkiU0ZDfygfsw5TCRIGxEb_j","t":"تطبيقات الحاسوب الثاني مهني عام 2025","f":"تطبيقات الحاسوب الثاني مهني عام 2025.pdf","b":"تطبيقات الحاسوب العام","d":"عام لجميع الفروع","s":"الثاني","k":"عام","e":"PDF","z":12819633},{"id":"1qQVz5mQmPoPAJzDXqcsA9ATRtT0S07WQ","t":"تطبيقات الحاسوب أول 25","f":"تطبيقات الحاسوب أول 25.pdf","b":"تطبيقات الحاسوب العام","d":"عام لجميع الفروع","s":"الأول","k":"عام","e":"PDF","z":42720590},{"id":"1djwhon5JlOQRLMrE7b-147q5B-t2uf-f","t":"تجاري اول25","f":"تجاري اول25.pdf","b":"الرياضيات","d":"عام لجميع الفروع","s":"الأول","k":"عام","e":"PDF","z":22691554},{"id":"1YG5f4YpkTyH1xM2WOGYgdwHbI1T6hRCM","t":"رياضيات الثاني صناعي25","f":"رياضيات الثاني صناعي25.pdf","b":"الرياضيات","d":"عام لجميع الفروع","s":"الثاني","k":"عام","e":"PDF","z":9967080},{"id":"1VBBNfBjHq-tLStsxFIrUBq4lnWF55u4S","t":"رياضيات ثالث صناعي 25","f":"رياضيات ثالث صناعي 25.pdf","b":"الرياضيات","d":"عام لجميع الفروع","s":"الثالث","k":"عام","e":"PDF","z":6342419},{"id":"1NwUaOx4gVMWwTqnxwRdR9NHk8qWwm3K2","t":"2025رياضيات زراعي فنون ثالث","f":"2025رياضيات  زراعي فنون ثالث.pdf","b":"الرياضيات","d":"عام لجميع الفروع","s":"الثالث","k":"عام","e":"PDF","z":3245773},{"id":"1hb_nZAZBJui4gdOVesDvJ1fYPPHYzBHC","t":"رياضيات أول 2025 صناعي","f":"رياضيات أول 2025 صناعي.pdf","b":"الرياضيات","d":"عام لجميع الفروع","s":"الأول","k":"عام","e":"PDF","z":10756148},{"id":"1d7rFz2Jk4sBR3n-EmdnDRvgXZGsekbcc","t":"رياضيات ثاني زراعي25","f":"رياضيات ثاني زراعي25.pdf","b":"الرياضيات","d":"عام لجميع الفروع","s":"الثاني","k":"عام","e":"PDF","z":4613055},{"id":"1ICi-onEdesKzjeoHuJVZfyfWwl_gUYR7","t":"زراعي اول رياضيات2025","f":"زراعي اول رياضيات2025.pdf","b":"الرياضيات","d":"عام لجميع الفروع","s":"الأول","k":"عام","e":"PDF","z":7140971},{"id":"1CCytE1omuvO_GdKreECb8pUANMaLHAz4","t":"طبيعيات أول 2025","f":"طبيعيات أول 2025.pdf","b":"الطبيعيات","d":"عام لجميع الفروع","s":"الأول","k":"عام","e":"PDF","z":18671014},{"id":"1zeD948BDHIIJXusdDM1OyiL6nhofrOEV","t":"طبيعيات ثاني 2025","f":"طبيعيات ثاني 2025.pdf","b":"الطبيعيات","d":"عام لجميع الفروع","s":"الثاني","k":"عام","e":"PDF","z":9237380},{"id":"1UBh5BvZ6aE5fM58WcaNYzHG7VboZqFso","t":"طبيعيات ثالث 2025","f":"طبيعيات ثالث 2025.pdf","b":"الطبيعيات","d":"عام لجميع الفروع","s":"الثالث","k":"عام","e":"PDF","z":7080171},{"id":"1Z0QlS785ftZvUDTnz26VQd5kxEplWttB","t":"عربي مهني اول","f":"عربي مهني اول.pdf","b":"اللغة العربية","d":"عام لجميع الفروع","s":"الأول","k":"عام","e":"PDF","z":3429541},{"id":"15sFzEoWcaIH4zJSnSvZ_ve-Jeyna6sGB","t":"عربي ثاني 25","f":"عربي ثاني 25.pdf","b":"اللغة العربية","d":"عام لجميع الفروع","s":"الثاني","k":"عام","e":"PDF","z":2298639},{"id":"1IZrei8OwKmkNF778PClyoZfnoAlpKQfq","t":"عربي ثالث25","f":"عربي ثالث25.pdf","b":"اللغة العربية","d":"عام لجميع الفروع","s":"الثالث","k":"عام","e":"PDF","z":2009461},{"id":"1hT7FjJl6NFCEfbKyPZTDntwwn2eIPVla","t":"بايوميكانيك اول","f":"بايوميكانيك اول.pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الأول","k":"عام","e":"PDF","z":6602789},{"id":"1cFPtJ73oYnV7fmk6xhkFjrJMJFL07JR_","t":"التدريب الرياضي الصف الأول","f":"التدريب الرياضي الصف الأول.pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الأول","k":"عملي","e":"PDF","z":2894695},{"id":"1Oc6qZCYHdtvkD0ZmrzT4d8WnGZxw6wuK","t":"التطبيقات العملية الرياضية صف الاول","f":"التطبيقات العملية الرياضية صف الاول .pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الأول","k":"عملي","e":"PDF","z":7529404},{"id":"1vHzBiFQ1eF6WZhculHEf1XLGVAFqjPQg","t":"كتاب التعلم الحركي الاول","f":"كتاب التعلم الحركي الاول .pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الأول","k":"عام","e":"PDF","z":3498859},{"id":"1eTVe-EJZzql77UzaAPgs5wK0J7dGx4a8","t":"التدريب الرياضي العلوم الرياضية ثاني","f":"التدريب الرياضي العلوم الرياضية ثاني.pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الثاني","k":"عملي","e":"PDF","z":15660979},{"id":"15SgCS8lLD5zBt_OblLjIs_Kqy5g8qpu3","t":"بايوميكانيك الصف الثاني","f":"بايوميكانيك الصف الثاني.pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الثاني","k":"عام","e":"PDF","z":6761429},{"id":"1i4GNmNGSJY6cbhk18DlrbWGIOeZLIwYT","t":"التعلم الحركي الصف الثاني","f":"التعلم الحركي الصف الثاني.pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الثاني","k":"عام","e":"PDF","z":2666044},{"id":"128IrakoRj5y06JLhEbr5hxdnPPaACJUF","t":"التطبيقات الرياضة الثاني","f":"التطبيقات الرياضة الثاني.pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الثاني","k":"عام","e":"PDF","z":14296467},{"id":"1S2kta1j6Q65v-0s3AgtTM14YwFY1yf5C","t":"كتاب البايوميكانيك للصف ثالث","f":"كتاب البايوميكانيك للصف ثالث.pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الثالث","k":"عام","e":"PDF","z":6887803},{"id":"1iLRiINmHArYflPV8wHWjQo9aPMut9kGT","t":"التدريب الرياضي","f":"التدريب  الرياضي .pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الثالث","k":"عملي","e":"PDF","z":22040624},{"id":"1QCEcJfZeHNYouftCIJHU5KyIqPtsCAPS","t":"التعلم الحركي","f":"التعلم الحركي.pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الثالث","k":"عام","e":"PDF","z":12473585},{"id":"11yI3BehtKVEgUQAUKiHZkdNhNvKdNr6Z","t":"التطبيقات الرياضية العملية للصف الثالث","f":"التطبيقات_الرياضية_العملية_للصف_الثالث.pdf","b":"العلوم الرياضية","d":"التربية والعلوم الرياضية","s":"الثالث","k":"عملي","e":"PDF","z":13423205},{"id":"1PyMP0MiTHwSBNSOIaoJu2zDFOLTeCGQX","t":"انكليزي ثالث زراعي 2025","f":"انكليزي ثالث زراعي 2025.pdf","b":"اللغة الانكليزية","d":"الزراعي","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1bqm5LzuuGMkdn2UMlRBd88mCd7U-DVN9","t":"انكليزي زراعي ثاني 2025","f":"انكليزي زراعي ثاني 2025.pdf","b":"اللغة الانكليزية","d":"الزراعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1-h40L5y2zrridy6CMwAxYDxTXSszM14S","t":"انكليزي الاول عام 2025","f":"انكليزي الاول عام 2025.pdf","b":"اللغة الانكليزية","d":"الزراعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1ScVnF6SirU8kfFzcX6mei82sDE7jF9e_","t":"سياحة ثاني 2025","f":"سياحة ثاني 2025.pdf","b":"اللغة الانكليزية","d":"السياحة","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1XvnHtSxgsMLxBci1ooxR8ryabox_eRu-","t":"انكليزي سياحة اول 2025","f":"انكليزي سياحة اول 2025.pdf","b":"اللغة الانكليزية","d":"السياحة","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1HnjKWIcb8cRu4tgMEyiqCGmvENXDY6pz","t":"انكليزي ثالث سياحة","f":"انكليزي ثالث سياحة.pdf","b":"اللغة الانكليزية","d":"السياحة","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1GWg3paatl5CTbNgmtuHeia-0Kx4m_EuX","t":"انكليزي تجاري اول2025","f":"انكليزي تجاري اول2025.pdf","b":"اللغة الانكليزية","d":"التجاري","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1yrJ7ghbzwnQ4PYl7XcbbQrA9G2XCbPkH","t":"انكليزي تجاري ثاني","f":"انكليزي تجاري ثاني.pdf","b":"اللغة الانكليزية","d":"التجاري","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"18WBp9CmM7SZwOWWqIG152sgFWlKzoO3V","t":"انكليزي تجاري ثالث 2025","f":"انكليزي تجاري ثالث 2025.pdf","b":"اللغة الانكليزية","d":"التجاري","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1aezVodYHaAQpNGcMGkNLwKY4sXW7l1nb","t":"انكليزي ثالث صناعي 2025","f":"انكليزي ثالث صناعي 2025.pdf","b":"اللغة الانكليزية","d":"الصناعي","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1wOdR3QxQI4ljuiP9lEQoxK7D9lv2QWMv","t":"انكليزي صناعي ثاني 2025","f":"انكليزي صناعي ثاني 2025.pdf","b":"اللغة الانكليزية","d":"الصناعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"19WSIP2-20u0gRRP5QGo1lwgxm1QbYh8I","t":"انكليزي الاول عام 2025","f":"انكليزي الاول عام 2025.pdf","b":"اللغة الانكليزية","d":"الصناعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1KH_k82vcmIFrdbd8V74RuncsxQJ0tyUv","t":"الثالث الانكليزي الرياضة","f":"الثالث الانكليزي الرياضة.pdf","b":"اللغة الانكليزية","d":"العلوم الرياضية","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"15cZT36rOMGS1Wy2JOyuLl9_rXHvOAf_Q","t":"كتاب اللغة الانكليزية الصف الثاني","f":"كتاب اللغة الانكليزية الصف الثاني .pdf","b":"اللغة الانكليزية","d":"العلوم الرياضية","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"16XEK09VFlAhVrdSN_qFLjFVtcH__9-B3","t":"انكليزي التربية الرياضية الاول","f":"انكليزي التربية الرياضية الاول.pdf","b":"اللغة الانكليزية","d":"العلوم الرياضية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1jP_jWMg591s84OUoGr5UJOiKc5_qSHKB","t":"انكليزي الثالث الفنون التطيبيقة 2025","f":"انكليزي الثالث الفنون التطيبيقة 2025.pdf","b":"اللغة الانكليزية","d":"الفنون التطبيقية","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1U9Sf2eZf2xLHnA5EifrjAPoC9Tnl-f9_","t":"انكليزي فنون ثاني 2025","f":"انكليزي فنون ثاني 2025.pdf","b":"اللغة الانكليزية","d":"الفنون التطبيقية","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"14_jANPKMhbj_ZLHfqo_EnFni-TaiKAtV","t":"انكليزي الاول عام 2025","f":"انكليزي الاول عام 2025.pdf","b":"اللغة الانكليزية","d":"الفنون التطبيقية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1IR8qTSwad8-Us8C5TGkgZ4AwhkwVABoC","t":"المكننة الزراعية أول 2025","f":"المكننة الزراعية أول 2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1DfwUSL-SKK-7RR29pj_sn1icfciDVCNY","t":"المشاتل ونباتات الزينة 1-2025","f":"المشاتل ونباتات الزينة_1-2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1cS8YCJZKNI4st3sioWv1xwhSu22G2Pre","t":"تربية النحل اول2025","f":"تربية النحل اول2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1KTqrt4Edv9o4qAPOXyAb9ROtB7UhxxXS","t":"مباديء المحاصيل اول 2025","f":"مباديء المحاصيل اول 2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1Po4jQgE06e75TR_B9bxUkT7Qk2KIa7U1","t":"تربية الحيوان اول 2025","f":"تربية الحيوان اول 2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1znH6ruW9-sjSLWqk0u1i_L_txofCinVR","t":"محاصيل الخضر والزراعة المحمية 2025","f":"محاصيل الخضر والزراعة المحمية 2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1BraZnChdeancAPafCQzVGeNLjs_lXy8N","t":"التربة والري 2025","f":"التربة والري 2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"10Gz2Xmp1FMegMPmiDnt0FYmA4BQNs7to","t":"المكننة الزراعية ثاني 2025","f":"المكننة الزراعية ثاني 2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1voY0UjgDjeDGF1piaNbui4Rwo8S-gMC9","t":"الاقتصاد الزراعي 6 -2025","f":"الاقتصاد الزراعي 6 -2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1gsjCy9YPHx_rPX3cqbT8wVR450InRVBC","t":"تربية الأسماك2025","f":"تربية الأسماك2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1baYAvJkPYA_sGelp9VH2bKoFPwYtTtkw","t":"المحاصيل الحقلية 2025","f":"المحاصيل الحقلية 2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1UXUuIo0f83mFv2Q2Leu1e0KkgfJjTDwR","t":"صناعات غذائية","f":"صناعات غذائية.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1qzB9dQ-eh2YePkateKG6GhK-2-PHajys","t":"وقاية المزروعات ثالث 2025","f":"وقاية المزروعات ثالث 2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1DThTHAC1ONEhcbIWdA3j8028ITjLBTsu","t":"صناعة الألبان ثالث 6- 2025","f":"صناعة الألبان ثالث 6- 2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1YyO-zvUR_bPj4b4jDhdyIzUd2e5AJoYN","t":"انتاج الفاكهة ثالث 2025","f":"انتاج الفاكهة ثالث 2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1KZVY1xaCKkJoPI79K0hepKuszaitNLN7","t":"تربية الدواجن ثالث 2025","f":"تربية الدواجن ثالث 2025.pdf","b":"الزراعي","d":"مناهج الزراعي","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1RtF-oYun6sSfazffPEYjdH-0r2xg6e55","t":"مبادئ محاسبة 2025","f":"مبادئ محاسبة 2025.pdf","b":"التجاري","d":"عام التجاري","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1oEmQ6NSPLOGcwRuV7ESdZMFDENm596rt","t":"كتاب الاحصاء أول pdf","f":"كتاب الاحصاء أول pdf.pdf","b":"التجاري","d":"عام التجاري","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1G4SxrB1Vd_w5sNeQHfRhP35oIYriKvrB","t":"كتاب مبادئ التسويق","f":"كتاب مبادئ التسويق.pdf","b":"التجاري","d":"عام التجاري","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"192BKb1xmcl-QLZe2GN2DwHQff_glmfHa","t":"مبادئ الإدارة","f":"مبادئ الإدارة.pdf","b":"التجاري","d":"عام التجاري","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1RikiS5XrwHWBvlfj59PvsKWKMNUiRNf1","t":"القانون التجاري","f":"القانون التجاري.pdf","b":"التجاري","d":"عام التجاري","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1GRPhy_FFNjFm6XBEfiWSzJZFLii9Vg34","t":"كتاب المالية والمصرفية الاول","f":"كتاب المالية والمصرفية الاول.pdf","b":"التجاري","d":"عام التجاري","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1FZXTUW2NfweyonTGNZfmZ5HE8CJjYP_d","t":"الرياضيات المالية 2025","f":"الرياضيات المالية 2025.pdf","b":"التجاري","d":"الإدارة","s":"الثاني","k":"عام","e":"PDF","z":6363984},{"id":"1dlu6hGlD3hNsKSQj1SAjCuIqFLMdJGhG","t":"اساسيات في الإدارة 2025","f":"اساسيات في الإدارة 2025.pdf","b":"التجاري","d":"الإدارة","s":"الثاني","k":"عام","e":"PDF","z":2681525},{"id":"1EY6krgmZdFM81E_DRmSvHatXIvbl4vu2","t":"مبادئ الاقتصاد الجزئي","f":"مبادئ الاقتصاد الجزئي.pdf","b":"التجاري","d":"الإدارة","s":"الثاني","k":"عام","e":"PDF","z":8441586},{"id":"1d3eeBx0_pdKUneV3S6j75cWTLB9VK1_d","t":"كتاب المحاسبة المتوسطة 2025","f":"كتاب المحاسبة المتوسطة 2025.pdf","b":"التجاري","d":"الإدارة","s":"الثاني","k":"عام","e":"PDF","z":3105722},{"id":"1jbNtGZWkjLKzXtUKxGygDzcNY99wrxAA","t":"تقنيات التسويق ثاني","f":"تقنيات التسويق ثاني.pdf","b":"التجاري","d":"الإدارة","s":"الثاني","k":"عام","e":"PDF","z":6677982},{"id":"1mPZsc6n2R1ySkotoy63nOL0mvJMVRo-7","t":"مبادئ محاسبة تكاليف الثاني","f":"مبادئ محاسبة تكاليف الثاني _.pdf","b":"التجاري","d":"الإدارة","s":"الثاني","k":"عام","e":"PDF","z":100295942},{"id":"1VRQHRrzDORzXRa2vBshDhU37f062qmz-","t":"ادارة المنشآت المالية 2025","f":"ادارة المنشآت المالية 2025.pdf","b":"التجاري","d":"الإدارة","s":"الثاني","k":"عام","e":"PDF","z":2157807},{"id":"11pZQYgYBFlXkiirgsYhAZ_6wW0_VFjq5","t":"النظام المحاسبي الموحد 2025","f":"النظام المحاسبي الموحد 2025 (1).pdf","b":"التجاري","d":"المحاسبة","s":"الثاني","k":"عام","e":"PDF","z":33713550},{"id":"1thBCaoMWi7C_ZGpo0p2cnC3EDn-ZbOdz","t":"الرياضيات المالية 2025","f":"الرياضيات المالية 2025.pdf","b":"التجاري","d":"المحاسبة","s":"الثاني","k":"عام","e":"PDF","z":6363984},{"id":"1ZdQ7Sf1nLs6F0Zc2UfpMUhe6yBpVT_ta","t":"كتاب التدقيق والرقابة","f":"كتاب التدقيق والرقابة.pdf","b":"التجاري","d":"المحاسبة","s":"الثاني","k":"عام","e":"PDF","z":9378800},{"id":"1LrkvC0fcXESYNcEqpqHAM04hCHkaXNAT","t":"مبادئ الاقتصاد الجزئي","f":"مبادئ الاقتصاد الجزئي.pdf","b":"التجاري","d":"المحاسبة","s":"الثاني","k":"عام","e":"PDF","z":8441586},{"id":"1q-sEPUbkrKozX2JIYbD_y_ONZnDu9J9J","t":"كتاب المحاسبة المتوسطة 2025","f":"كتاب المحاسبة المتوسطة 2025.pdf","b":"التجاري","d":"المحاسبة","s":"الثاني","k":"عام","e":"PDF","z":3105722},{"id":"1lF6rIX_52pSq8aplXH9fO5j5vb3Iu8uU","t":"مبادئ محاسبة تكاليف الثاني","f":"مبادئ محاسبة تكاليف الثاني _.pdf","b":"التجاري","d":"المحاسبة","s":"الثاني","k":"عام","e":"PDF","z":100295942},{"id":"1KzoPvgw027C05V1zRzY85XdrzH9z233m","t":"المحاسبة الحكومية","f":"المحاسبة الحكومية.pdf","b":"التجاري","d":"المحاسبة","s":"الثاني","k":"عام","e":"PDF","z":560165701},{"id":"1c7C_81TqzQf7rIvbaawQbQ_QJN07Pq3P","t":"كتاب المؤسسات المالية والمصرفية 2026","f":"كتاب المؤسسات المالية والمصرفية 2026.pdf","b":"التجاري","d":"المالية والمصرفية","s":"الثاني","k":"عام","e":"PDF","z":4675516},{"id":"1s4vhlyyC69ivq80l85_84uMpIFkIg-8x","t":"كتاب التسويق المصرفي 2026","f":"كتاب التسويق المصرفي 2026.pdf","b":"التجاري","d":"المالية والمصرفية","s":"الثاني","k":"عام","e":"PDF","z":2513538},{"id":"1OAC7BfGzDj8UhoI8tkY0IQGDDYBSmMIW","t":"كتاب الاقتصاد مالية ومصرفية 2026","f":"كتاب الاقتصاد مالية ومصرفية 2026.pdf","b":"التجاري","d":"المالية والمصرفية","s":"الثاني","k":"عام","e":"PDF","z":6933069},{"id":"1B7no2fI9jf93-ek8_hRLdEnnNTieDKNx","t":"النقود والمصارف نهائي 2026","f":"النقود والمصارف نهائي 2026.pdf","b":"التجاري","d":"المالية والمصرفية","s":"الثاني","k":"عام","e":"PDF","z":6784417},{"id":"1SF4gSwAsjxh4mbOz7-zkvP3GkQZdMqbX","t":"المالية العامة 2026","f":"المالية العامة 2026.pdf","b":"التجاري","d":"المالية والمصرفية","s":"الثاني","k":"عام","e":"PDF","z":1937435},{"id":"1sqxOQV0-UkvNuQm3ULMd9F_PBRIyv4ZW","t":"الرياضيات المالية 2025","f":"الرياضيات المالية 2025.pdf","b":"التجاري","d":"المالية والمصرفية","s":"الثاني","k":"عام","e":"PDF","z":6363984},{"id":"12CtiRAynJ1aSGXCRZmWhrhkYHuxVhOWY","t":"كتاب المحاسبة المتوسطة 2025","f":"كتاب المحاسبة المتوسطة 2025.pdf","b":"التجاري","d":"المالية والمصرفية","s":"الثاني","k":"عام","e":"PDF","z":3105722},{"id":"1JaGuzzhwyPlqYSK772LG7wsFrp8rW886","t":"كتاب المحاسبة الادارية 2025","f":"كتاب المحاسبة الادارية 2025.pdf","b":"التجاري","d":"الإدارة","s":"الثالث","k":"عام","e":"PDF","z":7539861},{"id":"1XHVWwope5YwLt5F3qF5cgb5Kw7sD9TFg","t":"كتاب ادارة الانتاج 2025","f":"كتاب ادارة الانتاج 2025.pdf","b":"التجاري","d":"الإدارة","s":"الثالث","k":"عام","e":"PDF","z":6272340},{"id":"1ovSOLYoIgTEHN1tHKapjQKLt0N-BTmqJ","t":"الاقتصاد الكلي ثالث 2025","f":"الاقتصاد الكلي ثالث 2025.pdf","b":"التجاري","d":"الإدارة","s":"الثالث","k":"عام","e":"PDF","z":7132761},{"id":"17yollTvOse-A_j4z5nJ-STeVfy5pP7gS","t":"الموارد البشرية 2025","f":"الموارد البشرية 2025.pdf","b":"التجاري","d":"الإدارة","s":"الثالث","k":"عام","e":"PDF","z":2400024},{"id":"1WDxXrhHNqhTtMFU_wPDCaJwYpqW6ViES","t":"الإدارة المالية 2025","f":"الإدارة المالية 2025.pdf","b":"التجاري","d":"الإدارة","s":"الثالث","k":"عام","e":"PDF","z":5718584},{"id":"1hnwel-Jf1wneeYry7kc4xcjKa09Y8VTN","t":"كتاب المحاسبة الادارية 2025","f":"كتاب المحاسبة الادارية 2025.pdf","b":"التجاري","d":"المحاسبة","s":"الثالث","k":"عام","e":"PDF","z":7539861},{"id":"1vOupwBbPdDqoO3ff1YkE49wjh-j4w9yY","t":"كتاب التكاليف ثالث 2025","f":"كتاب التكاليف ثالث 2025.pdf","b":"التجاري","d":"المحاسبة","s":"الثالث","k":"عام","e":"PDF","z":3901285},{"id":"1t3qQNHe4sUeEutEY6bJAZLc4GOWAkDZy","t":"محاسبة الشركات 2025","f":"محاسبة الشركات 2025.pdf","b":"التجاري","d":"المحاسبة","s":"الثالث","k":"عام","e":"PDF","z":3962460},{"id":"1FBUgXQELlMeINsRKAhGcucvHCIFPs2-a","t":"الاقتصاد الكلي ثالث 2025","f":"الاقتصاد الكلي ثالث 2025.pdf","b":"التجاري","d":"المحاسبة","s":"الثالث","k":"عام","e":"PDF","z":7132761},{"id":"1nMnMf4vLKIM0AmDWnNxWigyPL9P8A66Y","t":"محاسبة المنشآت المالية","f":"محاسبة المنشآت المالية _.pdf","b":"التجاري","d":"المحاسبة","s":"الثالث","k":"عام","e":"PDF","z":141869959},{"id":"1sePUFia2pDRAuBAuHqp9Ti3cdSr5NKdL","t":"مبادئ سياحة أول 2025","f":"مبادئ سياحة أول 2025.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الأول","k":"عام","e":"PDF","z":4839615},{"id":"1f3iDUf9vuYACPVPPB3BHEpZbcDPicx1E","t":"مهارات عملية اول عام 2025","f":"مهارات عملية اول عام 2025.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الأول","k":"عملي","e":"PDF","z":9616629},{"id":"16trELLJI8r-MeyOs7cN3IDcH3sEDPBtq","t":"جغرافية العراق السياحية - اول 2014","f":"جغرافية العراق السياحية - اول 2014.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الأول","k":"عام","e":"PDF","z":535943777},{"id":"1rfgJIyk4W6ON55TmgdJljqPe1NgqVQqp","t":"مبادئ المحاسبة كامل2014","f":"مبادئ المحاسبة كامل2014.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الأول","k":"عام","e":"PDF","z":208568507},{"id":"1UMJv9BjoZ8rMtW5EwXRxcFVdJ84eSns3","t":"علاقات عامة ثاني 2014","f":"علاقات عامة ثاني 2014.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الثاني","k":"عام","e":"PDF","z":8252241},{"id":"141Lgz5v_jPRVf_lQL5-HgzS2PUHd_EJE","t":"مكتب امامي ثاني 2025","f":"مكتب امامي ثاني 2025.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الثاني","k":"عام","e":"PDF","z":3911151},{"id":"1aGUVVKi-HoaJhQvJxdI5nlDVdcj7vjBH","t":"التدبير الفندقي- ثاني 2025","f":"التدبير الفندقي- ثاني 2025.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الثاني","k":"عام","e":"PDF","z":4856758},{"id":"19cWF9zER4TpDM89z1Cm9hgfcaLajpWjX","t":"معالم واثار العراق السياحية ثاني 2025","f":"معالم واثار العراق السياحية ثاني 2025.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الثاني","k":"عام","e":"PDF","z":12073548},{"id":"1Y2f_fNH70rHtuStkVLbFF6k2gGTBeK7o","t":"محاسبة فندقية ثاني 2014","f":"محاسبة فندقية ثاني 2014.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الثاني","k":"عام","e":"PDF","z":4371168},{"id":"1xB5CKl51Fg10TCcG-YA2TGb8YRJDdCjp","t":"مكتب امامي ثالث 2025","f":"مكتب امامي ثالث 2025.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الثالث","k":"عام","e":"PDF","z":12127326},{"id":"1f7ittpIyJ6M3sFdWyqH--Ik89a-8I5a3","t":"تدبير فندقي ثالث 2025","f":"تدبير فندقي ثالث 2025.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الثالث","k":"عام","e":"PDF","z":12969644},{"id":"1pm06tWgiEb3HW7Rj8JJ26XdcdUg4RsqA","t":"محاسبة فندقية ثالث 2025","f":"محاسبة فندقية ثالث 2025.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الثالث","k":"عام","e":"PDF","z":8807511},{"id":"1z6duvVV2rWLY_WWi6FtByY4qaqmK5_F8","t":"ارشاد سياحي ثالث 2025","f":"ارشاد سياحي ثالث 2025.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الثالث","k":"عام","e":"PDF","z":4872270},{"id":"1EWKbVumf9h-hKkegAjk2gUmSojDEtJpm","t":"ادارة السفر الثالث المعدل 2025","f":"ادارة السفر الثالث المعدل 2025.pdf","b":"السياحة والفندقة","d":"الإسكان الفندقي","s":"الثالث","k":"عام","e":"PDF","z":4320884},{"id":"1j7RF63rDSKWBL5H3xi2gLXtQ1TL2PHrV","t":"مبادئ سياحة أول 2025","f":"مبادئ سياحة أول 2025.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الأول","k":"عام","e":"PDF","z":4839615},{"id":"1ssfikUP3E2KHfFQWck3DfRplwEugvx9i","t":"مهارات عملية اول عام 2025","f":"مهارات عملية اول عام 2025.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الأول","k":"عملي","e":"PDF","z":9616629},{"id":"1Ozf3_I3ukvhYUB4_PEY7fHTNukFGp15y","t":"جغرافية العراق السياحية - اول 2014","f":"جغرافية العراق السياحية - اول 2014.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الأول","k":"عام","e":"PDF","z":535943777},{"id":"1l_pCqsuIGOTMlwrcPomhEemlAr2hyCmd","t":"مبادئ المحاسبة كامل2014","f":"مبادئ المحاسبة كامل2014.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الأول","k":"عام","e":"PDF","z":208568507},{"id":"1J63iX24SXqiGBRJBtl06Yvo3pHar43wt","t":"علاقات عامة ثاني 2014","f":"علاقات عامة ثاني 2014.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الثاني","k":"عام","e":"PDF","z":8252241},{"id":"17NjOy-bI8cWDKtkVPQDttLwlo__i9vdy","t":"ادارة الفنادق ثاني 2025","f":"ادارة الفنادق ثاني 2025.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الثاني","k":"عام","e":"PDF","z":7953374},{"id":"1mK9dM1Sts_v_o1axmUs3lK9-wmyVmgfE","t":"معالم واثار العراق السياحية ثاني 2025","f":"معالم واثار العراق السياحية ثاني 2025.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الثاني","k":"عام","e":"PDF","z":12073548},{"id":"1Jc0Tk_VT0oYCNC7NyFct114AshunKfO4","t":"محاسبة فندقية ثاني 2014","f":"محاسبة فندقية ثاني 2014.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الثاني","k":"عام","e":"PDF","z":4371168},{"id":"1bjGjqIBlEnqC8uJB2hwkN14deWRPti68","t":"التسويق السياحي ثاني 2023","f":"التسويق السياحي ثاني 2023.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الثاني","k":"عام","e":"PDF","z":6048071},{"id":"1hsEhdq3EBv12jU5AzTxHgCADEs6wqzEc","t":"الاقتصاد السياحي معدل الصف الثاني 2014","f":"الاقتصاد السياحي معدل الصف الثاني 2014.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الثاني","k":"عام","e":"PDF","z":1946774},{"id":"1OQ1-tA9CydM9vRc_sMy-o7TrK4B-KwDh","t":"محاسبة فندقية ثالث 2025","f":"محاسبة فندقية ثالث 2025.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الثالث","k":"عام","e":"PDF","z":8807511},{"id":"1caAmMndh5auWlQwquPGPidDi0sYikhsH","t":"ارشاد سياحي ثالث 2025","f":"ارشاد سياحي ثالث 2025.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الثالث","k":"عام","e":"PDF","z":4872270},{"id":"1CeaoEnaZWmyqwxQODXTZqBqG66D9Df0c","t":"السياحة المستدامة ثالث 2025","f":"السياحة المستدامة ثالث 2025.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الثالث","k":"عام","e":"PDF","z":4236506},{"id":"1jy9F7C3tWqE9V729M6ZXxNpclTKJ9IgN","t":"ادارة السفر الثالث المعدل 2025","f":"ادارة السفر الثالث المعدل 2025.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الثالث","k":"عام","e":"PDF","z":4320884},{"id":"12UaDbknLCo8diBqyzQUi0CXaXqZkJQJH","t":"التخطيط السياحي ثالث 2025","f":"التخطيط السياحي ثالث 2025.pdf","b":"السياحة والفندقة","d":"الإدارة السياحية","s":"الثالث","k":"عام","e":"PDF","z":3659632},{"id":"12MXvY9gIkEd9JW25UXJue9JpkaNO9cnc","t":"مبادئ سياحة أول 2025","f":"مبادئ سياحة أول 2025.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الأول","k":"عام","e":"PDF","z":4839615},{"id":"196juopm98DOj7pwgDKoIeoMv-d_WL-hA","t":"مهارات عملية اول عام 2025","f":"مهارات عملية اول عام 2025.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الأول","k":"عملي","e":"PDF","z":9616629},{"id":"1t0qB61yMXckwwlm1KXLLSnZcpD1YN82n","t":"جغرافية العراق السياحية - اول 2014","f":"جغرافية العراق السياحية - اول 2014.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الأول","k":"عام","e":"PDF","z":535943777},{"id":"15C2i8dmlDlhqa4Hz3-Zsa7dCJsDXmfKV","t":"مبادئ المحاسبة كامل2014","f":"مبادئ المحاسبة كامل2014.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الأول","k":"عام","e":"PDF","z":208568507},{"id":"1QS0mml-BHPU3PY73KoY6vLVgBAL4L6BQ","t":"علاقات عامة ثاني 2014","f":"علاقات عامة ثاني 2014.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الثاني","k":"عام","e":"PDF","z":8252241},{"id":"13jICvf1aN6cGA2i1Owd9kRCxMXXaCNX2","t":"تغذية ثاني 2025","f":"تغذية ثاني 2025.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الثاني","k":"عام","e":"PDF","z":3951441},{"id":"1AImV7Kpzx0mLjgCvr3Feg0LYWjGwuswR","t":"فن الضيافة - ثاني 2025","f":"فن الضيافة - ثاني 2025.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الثاني","k":"عام","e":"PDF","z":3742019},{"id":"1OiJPioNDzIwCYkJYm8P5-D34WpuIy8WK","t":"انتاج الأطعمة-ثاني 2025","f":"انتاج الأطعمة-ثاني 2025.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الثاني","k":"عام","e":"PDF","z":5643642},{"id":"1JtdMv2QdBMYU9DKzN2PSIvZLUjFZYVi6","t":"محاسبة فندقية ثاني 2014","f":"محاسبة فندقية ثاني 2014.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الثاني","k":"عام","e":"PDF","z":4371168},{"id":"1jxza8jhF0mq3SxYPj3a87fCP1rh_H9Qi","t":"تغذية ثالث 2025","f":"تغذية ثالث 2025.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الثالث","k":"عام","e":"PDF","z":4843127},{"id":"1zTfKFxRP-MTUgKQ7vDgjJgk9Ej_00At2","t":"محاسبة فندقية ثالث 2025","f":"محاسبة فندقية ثالث 2025.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الثالث","k":"عام","e":"PDF","z":8807511},{"id":"1MFKfFfQGx6U62YHeOWHNvibYa2XX8-t-","t":"مهارات فن الضيافة ثالث 2025","f":"مهارات فن الضيافة ثالث 2025.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الثالث","k":"عام","e":"PDF","z":10981603},{"id":"1SY8zKiMuW1y-Iiu58v1GTWGXYStMecZo","t":"مهارات انتاج اطعمة ثالث 2025","f":"مهارات انتاج اطعمة ثالث 2025.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة","s":"الثالث","k":"عام","e":"PDF","z":7378054},{"id":"1urE9qPYbYxEruy6GJomm2inUTChMe3OT","t":"TLM H3-C5 Poultry dishes V4.0 MC TM MAB MJ AS NA","f":"TLM_H3-C5 Poultry dishes_V4.0_MC_TM_MAB_MJ_AS_NA.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة (اليونسكو)","s":"الثالث","k":"يونسكو","e":"PDF","z":3176154},{"id":"15D2rqjF19GuflgN0iiKLfTx3asKUNiJw","t":"TLM H3-C4 Red meat and offal dishes V4.0 MC TM MAB MJ AS NA","f":"TLM_H3-C4 Red meat and offal dishes_V4.0_MC_TM_MAB_MJ_AS_NA.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة (اليونسكو)","s":"الثالث","k":"يونسكو","e":"PDF","z":4526704},{"id":"1RywT178Ze_enzvP_gdWP8EJmtbmfI1y0","t":"TLM H3-C3 Pasta and farinaceous dishes V4.0 MC TM MAB MJ AS NA","f":"TLM_H3-C3 Pasta and farinaceous dishes_V4.0_MC_TM_MAB_MJ_AS_NA.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة (اليونسكو)","s":"الثالث","k":"يونسكو","e":"PDF","z":3679616},{"id":"1UpY4ktU5hhP2wLzWJqA4688MT8j-33lm","t":"TLM H3-C2 Cold meats V4.0 MC AS TM MAB AS MJ AS ST","f":"TLM_H3-C2 Cold meats_V4.0_MC_AS_TM_MAB_AS_MJ_AS_ST.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة (اليونسكو)","s":"الثالث","k":"يونسكو","e":"PDF","z":3606259},{"id":"1GPXTDGvYuMQ-9tT_ZwX7Yopieg5BI4DE","t":"TLM H3-C1 Complex stocks V4.0 MC AS TM MAB AS MJ AS- AR ST","f":"TLM_H3-C1 Complex stocks_V4.0_MC_AS_TM_MAB_AS_MJ_AS- AR ST.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة (اليونسكو)","s":"الثالث","k":"يونسكو","e":"PDF","z":3345941},{"id":"1Hm6q7oW_TBmsXjqiV6PLDtLuzD9Or31G","t":"TLM ACH3-WBL Work based learning V3.0 RGt AS TM MJ - A","f":"TLM_ACH3-WBL Work based learning_V3.0_RGt_AS_TM_MJ - A.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة (اليونسكو)","s":"الثالث","k":"يونسكو","e":"PDF","z":2240719},{"id":"13mKqV8ydnK92wina9M9jwRXGxUXUEyY3","t":"TLM ACH3-PBL Project based learning V4.0 RGt TM AS MJ CO","f":"TLM_ACH3-PBL Project based learning_V4.0_RGt_TM_AS_MJ _CO.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة (اليونسكو)","s":"الثالث","k":"يونسكو","e":"PDF","z":2576916},{"id":"1fen4gHkwYxoxifU0qpUdwS9G5vjyaqE6","t":"TLM ACH3-BUS Develop a business plan V4.0 RG TM AS MAB MJ AS-CO","f":"TLM_ACH3-BUS Develop a business plan_V4.0_RG_TM_AS_MAB_MJ_AS-CO.pdf","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة (اليونسكو)","s":"الثالث","k":"يونسكو","e":"PDF","z":3295018},{"id":"1n0HQOjwV_jGFdUbo_s7PJneZS1O-Kf_w","t":"TLM H3-C6 Desserts and Bread V4.0 MC TM MAB MJ AS NA","f":"TLM_H3-C6 Desserts and Bread_V4.0_MC_TM_MAB_MJ_AS_NA.docx","b":"السياحة والفندقة","d":"الضيافة وإنتاج الأطعمة (اليونسكو)","s":"الثالث","k":"يونسكو","e":"DOCX","z":3297861},{"id":"13ajxiFihZELGwdTl3tqf9-ncx5Y0KATb","t":"فن التفصيل والخياطة اول 2025","f":"فن التفصيل والخياطة اول 2025.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1g-LnQGqfeFaobtdMVQ7Hvb-5208xOM3u","t":"كتاب التخطيط والالوان اول 2025","f":"كتاب_التخطيط_والالوان اول 2025.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1ik7lXtLhWV7i4bDrdIfDp13TLvqoZgFi","t":"كتاب التغذية الصف الاول 2025","f":"كتاب التغذية الصف الاول 2025 - Copy.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1y19XxKpprcEZ3_gDo8Q-DIG7TIH0KbsM","t":"2025الاشغال اسرية اول","f":"2025الاشغال اسرية اول.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1F-dMr_sLbbq-nlnmg2psQ8VE5b4dzuUO","t":"اسس التصميم 2025","f":"اسس التصميم 2025.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1_whSoSJGMfxmvt_VAmqKHGZXz6laYqaz","t":"فن التفصيل والخياطة الثاني2025","f":"فن التفصيل والخياطة الثاني2025.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1L6kkoIas6V0e6gyd5kOv_D5b923v1Ga1","t":"تغذية ثاني اسرية 2025","f":"تغذية ثاني اسرية 2025.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1GV9MKk4ziXfJT3A6mQEZBYWED5PttWDO","t":"تربية الطفل ثاني 2025","f":"تربية الطفل ثاني 2025.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1hri3IzGXZALKHPZHG-8QHHArusXdZkjR","t":"اشغال يدوية ـ ثاني ـ اسرية 2025","f":"اشغال يدوية ـ ثاني ـ اسرية 2025.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"14TOldi_SMVYMmGXqgfh3y-84wE6ECP1T","t":"تغذية فنون ثالث 2025","f":"تغذية فنون ثالث 2025.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1D9G4OWgwOvMh2le0-4LxNClU7IAnwKxP","t":"فن الاناقة والازياء ثالث اسرية 2025","f":"فن الاناقة والازياء ثالث اسرية 2025.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1xL4ukB-ZoluECHTigzqgKAtIAfvtPJYV","t":"خياطة ثالث اسرية 2025","f":"خياطة ثالث اسرية 2025.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1z64Wx8M3-KmRSlThclXFbt27q2xZZ3EL","t":"تربية طفل ثالث 2025","f":"تربية طفل ثالث  2025.pdf","b":"الفنون التطبيقية","d":"الفنون الأسرية","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1Lgzmuacgo9Vkc0Vrzto7LI2mkEporLPb","t":"كتاب الاشغال اليدوية ديكور اول 2025","f":"كتاب الاشغال اليدوية ديكور اول 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1ApuwgRs2BBTRblWurK5TCn2F6mYI2kpy","t":"اول ديكور المنزل 2025","f":"اول ديكور المنزل 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1Pe5V7ebHbGyet6S6HfrMC4GE_OEbr8uN","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1Ms9mwZnSfdDEe5Dd5jXo87xzHNuJlaBH","t":"كتاب التخطيط والالوان تعديل سنة 2025","f":"كتاب التخطيط والالوان تعديل سنة 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1Ynf0iDQ9rwStaEyXMxeypWHMbnE6lNTN","t":"اسس التصميم 2025","f":"اسس التصميم 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1l-tbYyOOsA1mnurG6etRlaWLqEkax14b","t":"الخامات والمواد ديكور ثاني 2025","f":"الخامات والمواد ديكور ثاني 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1sTSCy1__l-ckSSBTPEVOtNj64dYALIHw","t":"المنظورديكور ثاني 2025","f":"المنظورديكور ثاني 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1iYclB6RyVFf66eKN6BdHyVPlvWFAK6HH","t":"اشغال يدوية ثاني 2025","f":"اشغال يدوية ثاني 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1Q9OIlDBXoFuRlrypbY52RMIBk78GwSth","t":"تقنيات الديكور ثاني 2025","f":"تقنيات الديكور ثاني 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1vuzpOUPX5Fkc-7-SFDRuMbb085L6jKl-","t":"صناعة الاثاث ثالث ديكور 2025","f":"صناعة الاثاث ثالث ديكور 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1dFaWmcV1TFnnxwAW89I_m-rvGeC9T0JP","t":"كتاب الإخراج والإظهار 2025","f":"كتاب الإخراج والإظهار 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1-U8yFrUhaMfJiv0kv4AuSEz2NDrGCaP-","t":"كتاب المكملات نهائي 2025","f":"كتاب المكملات نهائي 2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"19EdZ5UQPjyUi6WKZ4Uk2Pv_1xHtm-oIO","t":"كتاب تقنيات الديكور ثالث2025","f":"كتاب تقنيات الديكور ثالث2025.pdf","b":"الفنون التطبيقية","d":"الديكور","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1Ukxpf2x35ZFthJ8TI-L5tjNhen43hDOs","t":"مبادئ شبكات 2025 اول","f":"مبادئ شبكات 2025 اول.pdf","b":"الحاسوب وتقنية المعلومات","d":"الذكاء الاصطناعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1kEGYNZsZucFS-bbsiUGu9L2tG8irzuOM","t":"تطبيقات الحاسوب أول 25","f":"تطبيقات الحاسوب أول 25.pdf","b":"الحاسوب وتقنية المعلومات","d":"الذكاء الاصطناعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"18QJaP-Oj8XQBC9RdfDJlnTdlCpqhx-a5","t":"اساسيات الكهرباء والالكترونيك2025","f":"اساسيات الكهرباء والالكترونيك2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الذكاء الاصطناعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1GXnEdK0P2tPeEndcYRAyFPjVEHEnKM3V","t":"المبادئ الاساسية للحاسوب2025","f":"المبادئ الاساسية للحاسوب2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الذكاء الاصطناعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1QWq92naXbiOWfda28MhDzLEJpd5H4ZOD","t":"متن تجميع الحاسوب الاول 2025","f":"متن تجميع الحاسوب الاول 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الذكاء الاصطناعي","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1dhAdPwgSXXDewg5dU1zfO-hsCMCUzdPk","t":"اساسيات الذكاء الاصطناعي2026 بعد التعديل","f":"اساسيات الذكاء الاصطناعي2026 بعد التعديل.pdf","b":"الحاسوب وتقنية المعلومات","d":"الذكاء الاصطناعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"12DlstiYyx_N0gUgzlETJvqKrrf0TINL9","t":"خوارزميات الذكاء الاصطناعي الصف الثاني","f":"خوارزميات الذكاء الاصطناعي الصف الثاني.pdf","b":"الحاسوب وتقنية المعلومات","d":"الذكاء الاصطناعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1zkhtY2EjI3QAaXACNBy1CPQC4PT31_Wv","t":"تطبيقات الحاسوب الثاني مهني عام 2025","f":"تطبيقات الحاسوب الثاني مهني عام 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الذكاء الاصطناعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1nQjs5OX7cKpJVhfl-tteUbWkuZC50QVv","t":"نهائي البيانات ولغات البرمجة ثاني","f":"نهائي_البيانات ولغات البرمجة _ثاني.pdf","b":"الحاسوب وتقنية المعلومات","d":"الذكاء الاصطناعي","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1jpLonTMYSk2eJad6KPAb-k8OlEbdnA9T","t":"مبادئ شبكات 2025 اول","f":"مبادئ شبكات 2025 اول.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1MkdtP4MgDTUVc5WWHN1anBdAPYHmzvg7","t":"تطبيقات الحاسوب أول 25","f":"تطبيقات الحاسوب أول 25.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1bLlMOTnurAd3NK0hAvp0iluMAejnrkfm","t":"اساسيات الكهرباء والالكترونيك2025","f":"اساسيات الكهرباء والالكترونيك2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1l_RHvOgIVPDHZKuS7CyeJBLL6X7qzr4_","t":"المبادئ الاساسية للحاسوب2025","f":"المبادئ الاساسية للحاسوب2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1tSq15luij3-q_GxV0WcS_doynmiL5j2w","t":"متن تجميع الحاسوب الاول 2025","f":"متن تجميع الحاسوب الاول 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1hLafiH8qZR-P1Cnoj7_qlkjm-v89Yudt","t":"تطبيقات الحاسوب الثاني مهني عام 2025","f":"تطبيقات الحاسوب الثاني مهني عام 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"10Ac6rYC5HHgz50UBK15wtWgUHulhGNMa","t":"تقنيات الاجهزة الخلوية ثاني2025","f":"تقنيات الاجهزة الخلوية ثاني2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"15n-ib6MAsb2nHfE24ktQaA6PWL4IWgnE","t":"شبكات لاسلكية ثاني2025","f":"شبكات لاسلكية ثاني2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1Ifuu9ZlkywxpfSOth9FIZ3os31p6GYob","t":"التصميم المنطقي 2025","f":"التصميم المنطقي 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1uIPQetW6wV9SrH4czTxiDfdGYGgr28M1","t":"الحوسبة المتنقلة الصف الثاني 2025","f":"الحوسبة المتنقلة الصف الثاني 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1XST0Z6uxGs_FZf_jXVrhaP5V-lzZxFAR","t":"صيانة الاجهزة الخلوية ثالث 2025","f":"صيانة الاجهزة الخلوية ثالث 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1DKQ0NL687bcOAx10RLgbOAK8KPZINFVO","t":"تكنلوجيا المحمول والأجهزة اللوحية 2025","f":"تكنلوجيا المحمول والأجهزة اللوحية 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1Kgx_oZWkXMpDgSeGq-N8oyiqTasWR0IN","t":"شبكات متحسسة لاسلكية ثالث 2025 مدمج","f":"شبكات متحسسة لاسلكية ثالث 2025 مدمج.pdf","b":"الحاسوب وتقنية المعلومات","d":"أجهزة الهاتف والحاسوب المحمولة","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1g4YEQ9rj0FRZ53cPq058PwP-tZ7GD4FT","t":"مبادئ شبكات 2025 اول","f":"مبادئ شبكات 2025 اول.pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1OFCNOeqIZtJwPxeID_4_rYDEURw4FzvG","t":"تطبيقات الحاسوب أول 25","f":"تطبيقات الحاسوب أول 25.pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1eRgg7HSqDzB0t1VisDKkwC2NXXaK-V-S","t":"اساسيات الكهرباء والالكترونيك2025","f":"اساسيات الكهرباء والالكترونيك2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1BAflfJZyqNQ0wXFqsHoG3eewPyDm3HVa","t":"المبادئ الاساسية للحاسوب2025","f":"المبادئ الاساسية للحاسوب2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1OsdD9GH0owsw5lCxmsVV6gIuEydCfnMW","t":"متن تجميع الحاسوب الاول 2025","f":"متن تجميع الحاسوب الاول 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1tDe-XRTXB4yVK6BUJcaDDFOJK169BzRO","t":"تطبيقات الحاسوب الثاني مهني عام 2025","f":"تطبيقات الحاسوب الثاني مهني عام 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1DzNCbxgWkUw0g0jHESRTSM89SW75a9eK","t":"قواعد البيانات 2025","f":"قواعد البيانات 2025 .pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1_-IHgbt9xTaGfDRLf26TQU3rwwxhfDzH","t":"النظم والادارة الالكترونية 2025","f":"النظم والادارة الالكترونية 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"10f2sPuISyaqnsKOj3WLBXN9qNb0Li5xx","t":"تقنيات الانترنت 2025","f":"تقنيات الانترنت 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1u87Jm45re9sEvoFlpRYRE1M0HrVxdu5C","t":"التجارة الألكترونية الثالث 2025","f":"التجارة الألكترونية الثالث 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1SSgIRExHGt-ytOLgLiGVwyZGigcc8aL9","t":"إدارة المشاريع ثالث جاهز 2025","f":"إدارة المشاريع ثالث جاهز 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1A4E5Yq8vcIt5fkOD9N8ZzCjRZrY7T7rl","t":"تصميم المواقع الالكترونية الصف الثالث 2025","f":"تصميم المواقع الالكترونية الصف الثالث 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الإدارة الإلكترونية","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1Db2tJol6sL4IL080dsnVFy_LjtbOFjeu","t":"مبادئ شبكات 2025 اول","f":"مبادئ شبكات 2025 اول.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1Cs1eKkaiEwZD3j_SvMqeJNmMI6H7jmp7","t":"تطبيقات الحاسوب أول 25","f":"تطبيقات الحاسوب أول 25.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1nMtAiw4GFZFw7FEgbxhtoajivcPxybMm","t":"اساسيات الكهرباء والالكترونيك2025","f":"اساسيات الكهرباء والالكترونيك2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1T7nAETCrfJA39nAL9Oecv-q5KqOv0KaN","t":"المبادئ الاساسية للحاسوب2025","f":"المبادئ الاساسية للحاسوب2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1-sfh9HJTT6vB11obc1viqnGZZiVbawc-","t":"متن تجميع الحاسوب الاول 2025","f":"متن تجميع الحاسوب الاول 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1ZK_zjGijnzP1x1f9rV3E27pK17IkN5Op","t":"تطبيقات الحاسوب الثاني مهني عام 2025","f":"تطبيقات الحاسوب الثاني مهني عام 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1M0dIoOn9qaC7oAXLnmnwLH1ZwkX5y7rO","t":"كتاب حماية انظمة التشغيل ثاني 2025","f":"كتاب حماية انظمة  التشغيل ثاني 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1Zhd9fCFpYKj8WE8erAtLJ6oID4OmywKi","t":"جاهز اساسيات الامن السيبراني نهائي 2025","f":"جاهز اساسيات الامن السيبراني نهائي 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1mBrmeFXsZ8fxDtbxTi7dJ4cToCoYYcir","t":"نهائي امن الشبكات ثاني 2025","f":"نهائي امن الشبكات ثاني 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1ccU0oMKti4_DmMz_HPJaS49JDg2jXZOd","t":"الذكاء الصناعي في الأمن السيبراني ثالث","f":"الذكاء الصناعي في الأمن السيبراني ثالث.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1f9C6VFk0MiC0N1xjie4QSVeWFUSdbYdJ","t":"كتاب نظم التشفير ثالث","f":"كتاب نظم التشفير ثالث.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1zTunw_jxJ5NCY7NNl53VYGx-M6pOtLG8","t":"التحقيق الجنائي الرقمي ثالث","f":"التحقيق الجنائي الرقمي ثالث.pdf","b":"الحاسوب وتقنية المعلومات","d":"الأمن السيبراني","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1a5l6e_-AQtJ8ApGZd9BOPQhImr-QTglf","t":"مبادئ شبكات 2025 اول","f":"مبادئ شبكات 2025 اول.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1TJQYcwBNFUI8rxm3erKsl5VmWv-j5ASn","t":"تطبيقات الحاسوب أول 25","f":"تطبيقات الحاسوب أول 25.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1smqwyS6nkIl786V95bW6Fwv_3vETW_Nc","t":"اساسيات الكهرباء والالكترونيك2025","f":"اساسيات الكهرباء والالكترونيك2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1VlPWpAL-aqk1S_PIap6ms-lxWJnN9L_d","t":"المبادئ الاساسية للحاسوب2025","f":"المبادئ الاساسية للحاسوب2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1IMC3BBp-Jd4LyQmNWsHU_PvmETkuqdkB","t":"متن تجميع الحاسوب الاول 2025","f":"متن تجميع الحاسوب الاول 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1GNISudnUVuz6Ncq8S_pNE_3SzuGXkR6g","t":"تطبيقات الحاسوب الثاني مهني عام 2025","f":"تطبيقات الحاسوب الثاني مهني عام 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1J9SyFClrKfY8FbuMpgZVhpiBufCftn_M","t":"صيانة الحاسوب ثاني2025","f":"صيانة الحاسوب ثاني2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1hSs66ZhLhRysWGXBLHI9wOAF8aX-aYFN","t":"التصميم المنطقي ثاني 2025","f":"التصميم المنطقي ثاني 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1XoZTdtiWu7WI6ou9K8s1TYkR4X-xDXk_","t":"شبكات حاسوب ثاني 2025","f":"شبكات حاسوب ثاني 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1ZZ8-OXxibZd4OHu4HO1tGBFVePZlvHW1","t":"المعالجات الدقيقة ثالث 2025","f":"المعالجات الدقيقة ثالث 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"10IrF1JFGy20jyhD33-QWJ-BuUZKI86mv","t":"مختبر وشبكات الانترنت ثالث 2025","f":"مختبر وشبكات الانترنت ثالث 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1fAxXMve0_z5SiPH_vIpL-dfLKDOAwHGq","t":"صيانة الحاسوب الثالث 2025","f":"صيانة الحاسوب الثالث 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"تجميع وصيانة الحاسوب","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1II3izIEwmimytxuA8qu8PS4g7cbEjLo0","t":"مبادئ شبكات 2025 اول","f":"مبادئ شبكات 2025 اول.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1xgYqQN6UOjoWpiuxBdibRzevgalUqsH_","t":"تطبيقات الحاسوب أول 25","f":"تطبيقات الحاسوب أول 25.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"19O_UFiWvXPzbys7JHE4-74zu575YQbQ3","t":"اساسيات الكهرباء والالكترونيك2025","f":"اساسيات الكهرباء والالكترونيك2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"1uzV8pPpWtQAQM4A5AHJ0Cxax7U4ClpdY","t":"المبادئ الاساسية للحاسوب2025","f":"المبادئ الاساسية للحاسوب2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"150HRycY3FUR9TCCpAqQV0NrwGg1_ue_Q","t":"متن تجميع الحاسوب الاول 2025","f":"متن تجميع الحاسوب الاول 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الأول","k":"عام","e":"PDF","z":0},{"id":"186kX-MDnZXHNecBYpxurl3sRSMDAnNeK","t":"تطبيقات الحاسوب الثاني مهني عام 2025","f":"تطبيقات الحاسوب الثاني مهني عام 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1Rz-9_8GkFhkmU17uQUWrEMDFzT1MIAFz","t":"صيانة الحاسوب ثاني2025","f":"صيانة الحاسوب ثاني2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1-41SvK2YPOs7Suhff3Ei3XBYtiAQ36DJ","t":"التصميم المنطقي ثاني 2025","f":"التصميم المنطقي ثاني 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"193hMn4k6L8v7KnzMb0AUI9wxeFYqH1AA","t":"شبكات حاسوب ثاني 2025","f":"شبكات حاسوب ثاني 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الثاني","k":"عام","e":"PDF","z":0},{"id":"1Vl3XfzJld-SVPSUYfCSdVfrgKonw7evW","t":"المعالجات الدقيقة ثالث2025","f":"المعالجات الدقيقة ثالث2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1w7d2z2FNcyNhS6Gdf77tcMcDPgSqj2Nu","t":"الاتصالات العملي متن كامل 2025","f":"الاتصالات العملي متن كامل 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1eoDcwkf01Y_4IFE-pW1LALaYK-MjNcKR","t":"اتصالات نظري ثالث شبكات 2025","f":"اتصالات نظري ثالث شبكات 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1TczpTnq-qtQn3NZoDIyTg9-RrEuzFXce","t":"شبكات الحاسوب الثالث 2025","f":"شبكات الحاسوب الثالث 2025.pdf","b":"الحاسوب وتقنية المعلومات","d":"شبكات الحاسوب","s":"الثالث","k":"عام","e":"PDF","z":0},{"id":"1DrE9uWOLytc1wDdRK3P_Gaei6Euspdfv","t":"تدريب عملي ليزر ثالث 2025","f":"تدريب عملي ليزر ثالث 2025.pdf","b":"الصناعي","d":"ليزر","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1bGSeiZ0b7FJwAQGFUDtNxEiNksk4989p","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"ليزر","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1NJ1EvNEbWjoq5wpACf0h3OCdqq2zlA3X","t":"رسم ليزر ثاني 2025","f":"رسم ليزر ثاني 2025.pdf","b":"الصناعي","d":"ليزر","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"10BMBqSI-I_HFPglctV7VpNi5Qhs_vvdB","t":"علوم ليزر اول2025","f":"علوم ليزر اول2025.pdf","b":"الصناعي","d":"ليزر","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1z2LTOS7F0Ny3Q4CRlvAW6D8NA_E0H9Qe","t":"تدريب ليزر ثاني 2025","f":"تدريب ليزر ثاني 2025.pdf","b":"الصناعي","d":"ليزر","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"13Rqv90_GJJS38tvuQf1n2FWARS-FTqc8","t":"كتاب العلوم ليزر ثالث 2025","f":"كتاب العلوم ليزر ثالث 2025.pdf","b":"الصناعي","d":"ليزر","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1qtYUpSNJvLUjWfltfvpdfi3z3YiBxb5n","t":"رسم ثالث ليزر تنقيح 2025","f":"رسم ثالث ليزر تنقيح 2025.pdf","b":"الصناعي","d":"ليزر","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1KWZsL7eoXJx9DR_niWe6CgDovRW3kRZo","t":"علوم ليزر ثاني 2025","f":"علوم ليزر ثاني 2025.pdf","b":"الصناعي","d":"ليزر","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1QjEVjauVtHJu6ye0ipc5ZGuShXrN6nOv","t":"التدريب العملي الاول ليزر 2025","f":"التدريب العملي الاول ليزر 2025.pdf","b":"الصناعي","d":"ليزر","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1T5mSbFtjCcfshht9aODobz9syBYA41c2","t":"علوم اول توليد 2025","f":"علوم اول توليد 2025.pdf","b":"الصناعي","d":"توليد الطاقة","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1VLbVFKq-P7BG5xelKobIBIyPxJqjmY-P","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"توليد الطاقة","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1YfyBAbxgOiSNA-1ZpF16C9csoXbsLJ3S","t":"تدريب توليد طاقة ثالث 2025","f":"تدريب توليد طاقة ثالث 2025.pdf","b":"الصناعي","d":"توليد الطاقة","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1YZBPakR3B-gxFT1KF1da2DRq2wu3A4YU","t":"رسم ثالث توليد طاقة 2025","f":"رسم ثالث توليد طاقة 2025.pdf","b":"الصناعي","d":"توليد الطاقة","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1WFny8i05WYLTB4ReohWAVb4Aqwyhlz6R","t":"تدريب عملي توليد طاقة ثاني 2025","f":"تدريب عملي توليد طاقة ثاني 2025.pdf","b":"الصناعي","d":"توليد الطاقة","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1I1yjSk5gOpCzg6g__-B-TluO0G5Rc9-G","t":"علوم توليد ثاني 2025","f":"علوم توليد ثاني 2025.pdf","b":"الصناعي","d":"توليد الطاقة","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1fbqZYf0lm4sb55oq5NqS0e6xMxsAgAt_","t":"عملي اول توليد 2025","f":"عملي اول توليد 2025.pdf","b":"الصناعي","d":"توليد الطاقة","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1RZRJRM3Zqeerh2bN3R9t3PiMzHrHMUJd","t":"رسم توليد ثاني 25","f":"رسم توليد ثاني 25.pdf","b":"الصناعي","d":"توليد الطاقة","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1fjQ8XURgmZKmGU0m5n4vztCe0BMurQyK","t":"علوم توليد ثالث 2025","f":"علوم توليد ثالث 2025.pdf","b":"الصناعي","d":"توليد الطاقة","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"16gmMaph-mfLlHOBezS4X-onDcl9pz41z","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"تكييف الهواء","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"13b41YHBTQEOgspqN0mWZLy3naudjvMXa","t":"علوم تكييف ثاني 2025","f":"علوم تكييف ثاني 2025.pdf","b":"الصناعي","d":"تكييف الهواء","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1kW_SKK8I_x9geDliarwHEs3JOb3f8N49","t":"تدريب تكييف ثاني 2025","f":"تدريب تكييف ثاني 2025.pdf","b":"الصناعي","d":"تكييف الهواء","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1VcnsAHzzGfnfKJX-T5585JqIaPcBUTx9","t":"رسم تكييف ثاني 2025","f":"رسم تكييف ثاني 2025.pdf","b":"الصناعي","d":"تكييف الهواء","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1CY3LLPMAWLDe_8xL0ChczszcL5kEIw5r","t":"علوم تكييف ثالث 2025","f":"علوم تكييف ثالث 2025.pdf","b":"الصناعي","d":"تكييف الهواء","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1ArLuYKov8g3DYbK-CZ2-5vOGKNRDcbW3","t":"رسم تكييف ثالث 2025","f":"رسم تكييف ثالث 2025.pdf","b":"الصناعي","d":"تكييف الهواء","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1p5AWwbZ7tvP1hrPfo46JrEBEbCCScxS6","t":"تدريب تكييف ثالث 2025","f":"تدريب تكييف ثالث 2025.pdf","b":"الصناعي","d":"تكييف الهواء","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1_OXabr1PyI38jxQHaIhXWciFk9V0SBTo","t":"علوم تكييف اول 2025","f":"علوم تكييف اول 2025.pdf","b":"الصناعي","d":"تكييف الهواء","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1uYpNq8vPoQw6RfRE3yiYOlddCNEhEmWc","t":"تدريب عملي تكييف أول 2025","f":"تدريب عملي تكييف أول 2025.pdf","b":"الصناعي","d":"تكييف الهواء","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1SsgNUijAZajKn443_ZEQm7fD9jmyVUe2","t":"علوم ثالث اعلام 2025","f":"علوم ثالث اعلام 2025.pdf","b":"الصناعي","d":"تكنولوجيا الإعلام","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"19pJLKE-HnAYvm3bOxoJprHl8nGQU1BOj","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"تكنولوجيا الإعلام","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1Hq1TikGWtjjiiGCxkBze0ytVDa4E96fx","t":"رسم ثالث تكنلوجيا اعلام 2025","f":"رسم ثالث تكنلوجيا اعلام 2025 .pdf","b":"الصناعي","d":"تكنولوجيا الإعلام","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1V_AZxq93VD-axDqz9sqDDxGa1_7dRLDa","t":"رسم ثاني تكنلوجيا اعلام 2025","f":"رسم ثاني تكنلوجيا اعلام 2025.pdf","b":"الصناعي","d":"تكنولوجيا الإعلام","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1ASdgTfENDC3DiWilUQJeXVgdG8KW5A9S","t":"علوم ثاني تكنولوجيا اعلام 2025","f":"علوم ثاني تكنولوجيا اعلام 2025.pdf","b":"الصناعي","d":"تكنولوجيا الإعلام","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1DXqWaAtLbp9OjuOp7W8aXq3vXgmvpDWg","t":"عملي ثالث تكنلوجيا اعلام 2025","f":"عملي ثالث تكنلوجيا اعلام 2025.pdf","b":"الصناعي","d":"تكنولوجيا الإعلام","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1rZT6VHHu-_6Z0WJSL7bRRabCc2kGsY8s","t":"علوم اول اعلام 2025","f":"علوم اول اعلام  2025.pdf","b":"الصناعي","d":"تكنولوجيا الإعلام","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1Nt1C9pozGu4D4S-t9zc4Ph3GoZpOdUzd","t":"تدريب اعلام ثاني 2025","f":"تدريب اعلام ثاني 2025.pdf","b":"الصناعي","d":"تكنولوجيا الإعلام","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1BJ-kQgGRK1V6iRMd7YA3p-RI4zztSE3k","t":"عملي اول تكنولوجيا 2025","f":"عملي اول تكنولوجيا 2025.pdf","b":"الصناعي","d":"تكنولوجيا الإعلام","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1q8FkRwjMH3idbDdktXU5Psb828MWmzxF","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"تكرير النفط","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"17lkm7tG4ik325sEuMQzJDTaAbL7Linbw","t":"رسم صناعي تكرير النفط ثالث 2025","f":"رسم صناعي تكرير النفط ثالث 2025.pdf","b":"الصناعي","d":"تكرير النفط","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1t5fQ3s_KrFzzkm1ZlLBCT16bT58Zc5kO","t":"العلوم الصناعية تكرير الاول 2025","f":"العلوم الصناعية تكرير الاول 2025.pdf","b":"الصناعي","d":"تكرير النفط","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1sL7GbLOewtrv9gZ0k0GrmmmcEk-nypHI","t":"علوم ثاني - تكرير 2025","f":"علوم ثاني - تكرير 2025.pdf","b":"الصناعي","d":"تكرير النفط","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1-dp9sxSiW3A6LNRJ2teFNF5bHxJyZa1a","t":"العلوم تكرير النفط ومعالجة الغاز الثالث2025","f":"العلوم تكرير النفط ومعالجة الغاز الثالث2025.pdf","b":"الصناعي","d":"تكرير النفط","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1S8-SkoIUNV_DZEBlGZxiDuq8XBIoKfh-","t":"رسم تكرير النفط ثاني 2025","f":"رسم تكرير النفط ثاني 2025.pdf","b":"الصناعي","d":"تكرير النفط","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1qUe_MpcJyNdG3Y8y3BeGqRAEQGCSgihc","t":"تدريب تكرير اول 2025","f":"تدريب تكرير اول 2025.pdf","b":"الصناعي","d":"تكرير النفط","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1LsOU16A3qQ2r-vWjjQuxKSBvM0YBl6c5","t":"تكرير تدريب ثاني 25","f":"تكرير تدريب ثاني 25.pdf","b":"الصناعي","d":"تكرير النفط","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1sfCriHHFo6H9SVb912QtQri8U1kyvPN-","t":"ثالث عملي تكرير 2025","f":"ثالث عملي تكرير 2025.pdf","b":"الصناعي","d":"تكرير النفط","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1XLzgegfYAiM0P8e_WreOwTxR2-aPJKUC","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"إلكترونيك وسيطرة","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1APj946JrwvnDDj_W3kzxZw865RwAT6p0","t":"رسم ثالث الكترونيك 2025","f":"رسم ثالث الكترونيك 2025.pdf","b":"الصناعي","d":"إلكترونيك وسيطرة","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1xsLFuSWM1FxI8Wk4UPyM2JHP28860df4","t":"علوم ثالث الكترونيك 2025","f":"علوم ثالث الكترونيك 2025.pdf","b":"الصناعي","d":"إلكترونيك وسيطرة","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1wyOSrhvGkFI8AedEqWI2fu_ttITQWz0w","t":"تدريب اول الكترونيك 2025","f":"تدريب اول الكترونيك 2025.pdf","b":"الصناعي","d":"إلكترونيك وسيطرة","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1oghQYwPHNuqhBBQxTINcjPx4QEERBGeB","t":"علوم الكترونيك اول 2025","f":"علوم الكترونيك اول 2025.pdf","b":"الصناعي","d":"إلكترونيك وسيطرة","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1MIXNT9Ecgz_GeTCD63ilbFgAyLeJbmpf","t":"علوم الكترونيك ثاني 2025","f":"علوم الكترونيك ثاني 2025.pdf","b":"الصناعي","d":"إلكترونيك وسيطرة","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1sxcyIaMyiJA2Fk5pJ9bOX8xItXfN-68a","t":"رسم الكترونيك ثاني 2025","f":"رسم الكترونيك ثاني 2025.pdf","b":"الصناعي","d":"إلكترونيك وسيطرة","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1HZ2wRhOwkRWpv5TjvLoO9k2EaCnTd4y4","t":"تدريب ثاني الكترونيك 2025","f":"تدريب ثاني الكترونيك 2025.pdf","b":"الصناعي","d":"إلكترونيك وسيطرة","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1702dZllxuWv7TBuYO0Bc37ntehnTZtnY","t":"تدريب عملي الكترونيك ثالث 2025","f":"تدريب عملي الكترونيك ثالث 2025.pdf","b":"الصناعي","d":"إلكترونيك وسيطرة","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1AfU6FTKkZFHQeFXB8jQ64mQPeW5nJhrC","t":"علوم اول خزف 2025","f":"علوم اول خزف 2025.pdf","b":"الصناعي","d":"الخزف والزجاج","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"17CCU_c9VxKD-lCY--aPjVl5YZ13aSrVT","t":"تدريب خزف أول 2025","f":"تدريب خزف أول 2025.pdf","b":"الصناعي","d":"الخزف والزجاج","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1klPaCcNbRTU8AECfEulOpG7KwtiWbIZY","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"الخزف والزجاج","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"12sThR6yiy2lnrmqfunq06pdnFGLG4mpm","t":"علوم ثالث خزف 2025","f":"علوم ثالث خزف 2025.pdf","b":"الصناعي","d":"الخزف والزجاج","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1m4GrhP3zCMLnw-LUWU1saCV-rlf6Dy9J","t":"تدريب عملي ثالث خزف 2025","f":"تدريب عملي ثالث خزف 2025.pdf","b":"الصناعي","d":"الخزف والزجاج","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1RK9cjpoCpehd6_KCoyKt9FuRyIC4AWPP","t":"رسم ثالث خزف 2025","f":"رسم ثالث خزف 2025.pdf","b":"الصناعي","d":"الخزف والزجاج","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1-2qqTPXbWOU43SQ5NZJsgK8ltav4_yUU","t":"تدريب ثاني خزف 2025","f":"تدريب ثاني خزف 2025.pdf","b":"الصناعي","d":"الخزف والزجاج","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"17w2VSNJM0iEnTM7QqK5UEtdKh09teq_I","t":"رسم خزف ثاني 2025","f":"رسم خزف ثاني 2025.pdf","b":"الصناعي","d":"الخزف والزجاج","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1fdL2WUATpibEs_XjRh4No_UFai3iljSu","t":"علوم خزف ثاني 2025","f":"علوم خزف ثاني 2025.pdf","b":"الصناعي","d":"الخزف والزجاج","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1U5OkrPO0NPE1gxnTIFzhBbXWlNLJu_U9","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"أجهزة طبية","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1HfcGgc_Z4YwnvvHv6mOumkBhT3Yvq_PT","t":"اجهزة طبية عملي ثاني 2025","f":"اجهزة طبية _عملي_ثاني 2025.pdf","b":"الصناعي","d":"أجهزة طبية","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1Yi9VhxhTDTiL2QAYCkxjKnVqcVbSusNv","t":"رسم اجهزة طبية ثالث 2025","f":"رسم اجهزة طبية ثالث 2025.pdf","b":"الصناعي","d":"أجهزة طبية","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1GVcaXHxaZH4uCbz5NQFsXdqA85EOfPbI","t":"تدريب اجهزة طبية اول 2025","f":"تدريب اجهزة طبية اول 2025.pdf","b":"الصناعي","d":"أجهزة طبية","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1q4vsBgFfrYGex-u4ZCGTXBbDPJRqum3n","t":"تدريب ثالث اجهزة طبية 2025","f":"تدريب ثالث اجهزة طبية 2025.pdf","b":"الصناعي","d":"أجهزة طبية","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1vmSj1jUGl_v2Hn-_Wu2sGzXdioursa5u","t":"علوم ثاني اجهزة طبية 2025","f":"علوم ثاني اجهزة طبية  2025.pdf","b":"الصناعي","d":"أجهزة طبية","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1nHbl8N01VfLrU5zwgFpMSlNq5Y9Db5Sm","t":"علوم طبية الاول 2025","f":"علوم طبية الاول 2025.pdf","b":"الصناعي","d":"أجهزة طبية","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1aiQD0Q_i5bqkZ0GWIHxu3NOblftu2AQ4","t":"رسم ثاني اجهزة طبية 2025","f":"رسم ثاني اجهزة طبية 2025.pdf","b":"الصناعي","d":"أجهزة طبية","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1yZonZBKe4ILfPDlKwT6nNNVfhi_O9_hC","t":"علوم ثالث اجهزة طبية 2025","f":"علوم ثالث اجهزة طبية 2025.pdf","b":"الصناعي","d":"أجهزة طبية","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1w_c3IMQ6u6S6zxEgJqrDN0pvG2_mW4OU","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"تكنولوجيا صناعية","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1NcvQmx-JqbrsCIPL_A1EWADuSeUgMa-B","t":"علوم ثاني تكنلوجيا صناعية 2025","f":"علوم ثاني تكنلوجيا صناعية 2025.pdf","b":"الصناعي","d":"تكنولوجيا صناعية","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1mBvW_e3AT53LXjqb3co8DIL5yPtDEn65","t":"رسم ثالث تكنلوجيا صناعية 2025","f":"رسم ثالث تكنلوجيا صناعية 2025.pdf","b":"الصناعي","d":"تكنولوجيا صناعية","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1kB_bMfkA5EsmEtV0X1pGSGyCQ_W9hhSM","t":"علوم اول تكنلوجيا صناعية 2025","f":"علوم  اول تكنلوجيا صناعية 2025.pdf","b":"الصناعي","d":"تكنولوجيا صناعية","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1TJG4ND9R1I4tWLpvFoz-TNdmxzviFZmt","t":"تدريب ثالث تكنلوجيا صناعية 2025","f":"تدريب ثالث تكنلوجيا صناعية 2025.pdf","b":"الصناعي","d":"تكنولوجيا صناعية","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"19O_Xe-oH5Qcl_z6LeWpy3dTZUOpQRYAH","t":"تدريب تكنلوجيا صناعية ثاني 2025","f":"تدريب تكنلوجيا صناعية ثاني 2025.pdf","b":"الصناعي","d":"تكنولوجيا صناعية","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1DGKya0bx22cN5VG0aPUpN9BDv2khoyCK","t":"علوم ثالث تكنلوجيا صناعية 2025","f":"علوم ثالث تكنلوجيا صناعية 2025.pdf","b":"الصناعي","d":"تكنولوجيا صناعية","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"16AoHR_bVdzc7kL6-_V20BPyESs5VC1Qh","t":"رسم ثاني تكنلوجيا صناعية 2025","f":"رسم ثاني تكنلوجيا صناعية 2025.pdf","b":"الصناعي","d":"تكنولوجيا صناعية","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1ZG8s4A6iPM60rBCEKYzgrjQALCpUrOHO","t":"تدريب اول تكنلوجيا صناعية 2025","f":"تدريب اول تكنلوجيا صناعية 2025.pdf","b":"الصناعي","d":"تكنولوجيا صناعية","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1kX89aCbmIFRHxUTIrQwVQPCJs6HfrTYI","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"البناء","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1_gbVHy5s-HqSEL_QYI_9JZnmJijh_-jB","t":"علوم ثالث بناء","f":"علوم ثالث بناء.pdf","b":"الصناعي","d":"البناء","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1UhcZKVh6GSvTGwszZmjtnustQLjqn1n3","t":"عملي اول بناء2025","f":"عملي اول بناء2025.pdf","b":"الصناعي","d":"البناء","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1PeZpmIQ0kTo9ukRnULSmszp3fkWB-EFk","t":"2025علوم ثاني بناء","f":"2025علوم ثاني بناء.pdf","b":"الصناعي","d":"البناء","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1v9KEe_L4sMWZRujPH4GoWklAGc5vb7Lk","t":"2025رسم ثاني بناء","f":"2025رسم ثاني بناء.pdf","b":"الصناعي","d":"البناء","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"11LW_D6yt4Rg7iTZU14uErFahZEriVa8C","t":"تدريب ثالث بناء","f":"تدريب ثالث بناء.pdf","b":"الصناعي","d":"البناء","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1icF-30az92MaouqQeZwhrJnmD-iIE1sA","t":"علوم اول بناء 2025","f":"علوم اول بناء 2025.pdf","b":"الصناعي","d":"البناء","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1DaUNkswgJvVI0GXi1wg9Z_P0vpO3mzSO","t":"2025عملي ثاني بناء","f":"2025عملي ثاني بناء.pdf","b":"الصناعي","d":"البناء","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1DNPnUht89TQ6MoktK8MUevz6J4mSzsRq","t":"رسم ثالث بناء","f":"رسم ثالث بناء.pdf","b":"الصناعي","d":"البناء","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"17acPSpojz-kPgu9xxUaTAm7InDf0bq1q","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"الاتصالات","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1k-Vt-I3moNcHqnv9RpKSHIXVEsB0EnU6","t":"تدريب ثاني اتصالات 2025","f":"تدريب ثاني اتصالات 2025.pdf","b":"الصناعي","d":"الاتصالات","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"18KsSaw-HDg799OCuTvFCP6zmqBW2aacC","t":"عملي ثالث اتصالات 2025","f":"عملي ثالث اتصالات 2025.pdf","b":"الصناعي","d":"الاتصالات","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1f2ke9QdR4Ew6RVXJ_okTkza-M814JEVs","t":"رسم ثاني اتصالات 2025","f":"رسم ثاني اتصالات 2025.pdf","b":"الصناعي","d":"الاتصالات","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"19O7xVSG-O9CJdd1eqnUCjco5fZP6ALiy","t":"علوم اتصالات ثاني 2025","f":"علوم اتصالات ثاني 2025.pdf","b":"الصناعي","d":"الاتصالات","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1-UWssczoBP3Xmrlz2jzJSaW-643qQWhJ","t":"علوم اتصالات اول 2025","f":"علوم اتصالات اول 2025.pdf","b":"الصناعي","d":"الاتصالات","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1_Up56TDwQyJIolL-dqHAGkXDQyTP6nAK","t":"رسم صناعي ثالث اتصالات 2025","f":"رسم صناعي ثالث اتصالات 2025.pdf","b":"الصناعي","d":"الاتصالات","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1mhpQcAyV4hbzMkMf7Ws2WKb9uhh6Mki5","t":"علوم ثالث اتصالات 2025","f":"علوم ثالث اتصالات 2025.pdf","b":"الصناعي","d":"الاتصالات","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1mMDKJjZURuogquMpbcxuR83HKIU69gVw","t":"تدريب عملي اول اتصالات 2025","f":"تدريب عملي اول اتصالات 2025.pdf","b":"الصناعي","d":"الاتصالات","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1UZVUkh65SHM-wgoVAB6vTf6N9dn7oUtv","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"صناعات بتروكيمياوية","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1kz8YuYSYtZvZ65inrpMwBJoSW_6F2Vjw","t":"تدريب عملي اول بترو 2025","f":"تدريب عملي اول بترو 2025.pdf","b":"الصناعي","d":"صناعات بتروكيمياوية","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1opoYE2jcEHeuo45_D3nkiyC8IWslIxN1","t":"علوم بترو ثاني 2025","f":"علوم بترو ثاني 2025.pdf","b":"الصناعي","d":"صناعات بتروكيمياوية","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1EE2KuvZSpV4o25JCarjmQkFMJkW3A_Oz","t":"الرسم الصناعي الصناعات البتروكيمياوية ثالث 2025","f":"الرسم الصناعي الصناعات البتروكيمياوية ثالث 2025.pdf","b":"الصناعي","d":"صناعات بتروكيمياوية","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1k8s8ZxTqLXWct8NuBvMxJhMLYTRKrwWc","t":"الرسم صناعي ثاني بترو 2025","f":"الرسم صناعي ثاني بترو 2025.pdf","b":"الصناعي","d":"صناعات بتروكيمياوية","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1wK5MPVu7DsvE-Aw-K-EoUoIBzcPQdjWu","t":"2025 علوم بترو ثالث","f":"2025 علوم بترو ثالث.pdf","b":"الصناعي","d":"صناعات بتروكيمياوية","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1cymzpBC3vmNn0RCg3J7tVNdD9HPlsjCC","t":"تدريب بترو ثاني 2025","f":"تدريب بترو ثاني 2025.pdf","b":"الصناعي","d":"صناعات بتروكيمياوية","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"17e7A1l3eD28RvJP526DvC3jz7tlLku8I","t":"تدريب عملي ثالث 2025الصناعات البتروكيمياوية","f":"تدريب عملي ثالث 2025الصناعات البتروكيمياوية.pdf","b":"الصناعي","d":"صناعات بتروكيمياوية","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1jJKktmOgKIblsAxGVKWZKVD0-V1Eo2xN","t":"علوم بترو الاول 2025","f":"علوم بترو الاول 2025.pdf","b":"الصناعي","d":"صناعات بتروكيمياوية","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1z8SyPy_WANXbxuvls9ZVfpGzRURXn-8o","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"السباكة","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1YzcXviu9CxC48t6Tsgf9Jd--7Yga14qM","t":"تدريب سباكة ثاني 2025","f":"تدريب سباكة ثاني 2025.pdf","b":"الصناعي","d":"السباكة","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1yqVuKEK0bhXjZH5sFjJBkYVKQMux4i_D","t":"تدريب سباكة أول 2025","f":"تدريب سباكة أول 2025.pdf","b":"الصناعي","d":"السباكة","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1yfj9Ajv8NQZxtLK9ap05O3gAvXhWlhmq","t":"تدريب ثالث سباكة 2025","f":"تدريب ثالث سباكة 2025.pdf","b":"الصناعي","d":"السباكة","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1U525xG1uHeNOtAZO_a1_yk18H2AhsCWp","t":"علوم 3 سباكه 2025دمج","f":"علوم 3 سباكه 2025دمج.pdf","b":"الصناعي","d":"السباكة","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1omA8_mFcBm8JMtL30EKW_vN-fcZ6MzfF","t":"الرسم الصناعي تكنولوجيا سباكة ثاني","f":"الرسم الصناعي تكنولوجيا سباكة ثاني.pdf","b":"الصناعي","d":"السباكة","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1D-YB14C-VgGrkjfS8UzPxND252n4XH-Y","t":"رسم سباكة ثالث 2025","f":"رسم سباكة ثالث 2025.pdf","b":"الصناعي","d":"السباكة","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1GCQ4zP3jqrqbFOgt8qrvxnUBqQ8cpfPd","t":"علوم اول سباكة 25","f":"علوم اول سباكة 25.pdf","b":"الصناعي","d":"السباكة","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1t1wK9hxy6v38dSMagmA6UynuOHhpwlsc","t":"علوم ثاني سباكة 2025","f":"علوم ثاني سباكة 2025.pdf","b":"الصناعي","d":"السباكة","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1RwpEZNCaGL--N6M0c5aq3vEXW6W--Q4e","t":"رسم ثاني صناعات غذائية 2025","f":"رسم ثاني صناعات غذائية 2025.pdf","b":"الصناعي","d":"صناعات غذائية","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1EgVx2v5DULOEfTZg0ESxzEY8eXg9vFZD","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"صناعات غذائية","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1_z_PNE5zVAKKci5eyVg3MvrC3W6a6T-T","t":"علوم ثالث صناعات غذائية 2014","f":"علوم ثالث صناعات غذائية 2014.pdf","b":"الصناعي","d":"صناعات غذائية","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"17aQK7Jk2BOPznHctEtzdG041wYEL77zp","t":"تدريب ثالث صناعات غذائية 2014","f":"تدريب ثالث صناعات غذائية 2014.pdf","b":"الصناعي","d":"صناعات غذائية","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1kin9Hd6ci50_Zpxc48OQ4n6hhiOBumlz","t":"تدريب ثاني صناعات غذائية 2013","f":"تدريب ثاني صناعات غذائية 2013.pdf","b":"الصناعي","d":"صناعات غذائية","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1tKpNNIeia33JzMqy_j52i51E6JqzWq9Z","t":"علوم ثاني صناعات غذائية 2014","f":"علوم ثاني صناعات غذائية  2014.pdf","b":"الصناعي","d":"صناعات غذائية","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1yl7Z00dsuo9Rpt5RppAYdfIuEFxqunvM","t":"رسم ثالث صناعات غذائية 2014","f":"رسم ثالث صناعات غذائية 2014.pdf","b":"الصناعي","d":"صناعات غذائية","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1iuhFHjXYn--hVVK7UFpI1ypo82dw8IDv","t":"علوم أول صناعات غذائية 2014","f":"علوم أول صناعات غذائية 2014.pdf","b":"الصناعي","d":"صناعات غذائية","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1rVi0Cvoi5hVjoJPwFKM5Odeu-SuzI8E3","t":"تدريب أول صناعات غذائية 2014","f":"تدريب أول صناعات غذائية 2014.pdf","b":"الصناعي","d":"صناعات غذائية","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1IDjkbbkVYjlpTmC7uBHUgKgZcR0lp7Ng","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"السيارات","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"13o0AnXymOf8eary4ZVvabQTdh2sUrnyt","t":"رسم سيارات ثالث 2025","f":"رسم سيارات ثالث 2025.pdf","b":"الصناعي","d":"السيارات","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1ONT85IXqm2vLq4cg8IoDn9elTSWdya-N","t":"علوم اول السيارات 2025","f":"علوم اول السيارات 2025 - Copy.pdf","b":"الصناعي","d":"السيارات","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1vJxw0JnydmJQ8pNriZaCAKhewkK2xbKv","t":"الرسم الصناعي ثاني السيارات 2025","f":"الرسم الصناعي  ثاني السيارات 2025.pdf","b":"الصناعي","d":"السيارات","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1WpadSTRWf3nrFF5Agd5cEx1f0-S2ARK6","t":"علوم سيارات2025 ثالث","f":"علوم سيارات2025 ثالث.pdf","b":"الصناعي","d":"السيارات","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1seMzw92tNpDBa8b0qqA4mfTApdQ-T_zB","t":"تدريب عملي سيارات اول","f":"تدريب عملي سيارات اول.pdf","b":"الصناعي","d":"السيارات","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1IGF6XLTrkChCYv4BSgF466d59RAQVIL8","t":"تدريب عملي سيارات ثاني 2025","f":"تدريب عملي سيارات ثاني 2025.pdf","b":"الصناعي","d":"السيارات","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1hisgUWFxs9D9JuDpy3dz0AvHJxcgWU44","t":"العلوم الصناعية 2025ثاني السيارات.docx","f":"العلوم الصناعية 2025ثاني السيارات.docx.pdf","b":"الصناعي","d":"السيارات","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1BT5J7z7Cp7q9MLquk8oOZtcLb0SLcb3L","t":"عملي 3 سيارات 25","f":"عملي 3 سيارات 25.pdf","b":"الصناعي","d":"السيارات","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1pC804OZ6MeYkqTMjbQTawyDWco-fOst1","t":"رسم ثاني كهرباء 2025","f":"رسم ثاني كهرباء 2025.pdf","b":"الصناعي","d":"الكهرباء","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1YxJeJvtSEbD-ZvhyTXCnAFxQSv0Ty-rw","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"الكهرباء","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1wUmQanwLpY6r_2NEneeV2-wkA-YceAml","t":"رسم ثالث كهرباء 2025","f":"رسم ثالث كهرباء 2025.pdf","b":"الصناعي","d":"الكهرباء","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1pXF7FWWPnaXJlJ2EwnyVdXMSjxoJfZz_","t":"تدريب كهرباء ثاني 2025","f":"تدريب كهرباء ثاني 2025.pdf","b":"الصناعي","d":"الكهرباء","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1_a6qeTo5-rlKOOMeJXMDFolrQTwGwBqh","t":"علوم كهرباء أول 2025","f":"علوم كهرباء أول 2025.pdf","b":"الصناعي","d":"الكهرباء","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1prmUOfiegO5G7dfH5x5IudluBwFxnldu","t":"نهائي علوم كهرباء ثالث","f":"نهائي_علوم_كهرباء_ثالث.pdf","b":"الصناعي","d":"الكهرباء","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1WkIUlbljVsc4dTZNph5qwWzTXIGjTZrQ","t":"علوم صناعية كهرباء ثاني نهائي","f":"علوم صناعية_كهرباء ثاني_نهائي.pdf","b":"الصناعي","d":"الكهرباء","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"11ypPrCW7f9Cu9E9vrLMV_cZGdCJdhyUG","t":"التدريب العملي كهرباء اول","f":"التدريب العملي كهرباء اول.pdf","b":"الصناعي","d":"الكهرباء","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1YP2UPfWgRYkoSQazGF3Za-2Mk-UTxBRr","t":"كهرباء عملي ثالث2025","f":"كهرباء عملي ثالث2025.pdf","b":"الصناعي","d":"الكهرباء","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1NoIYwlpXdqBkbIntFwp7Gk4TjG8TfgGW","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"صيانة المصاعد","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1qEXiGFfOoG2xfBtY2fCEG4T23hmycaAE","t":"عملي ثاني مصاعد 2025","f":"عملي ثاني مصاعد 2025.pdf","b":"الصناعي","d":"صيانة المصاعد","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1o4iZqae-UvHfr4BYEJpCHOFnc9YngrhB","t":"رسم ثاني مصاعد 2025","f":"رسم ثاني مصاعد 2025.pdf","b":"الصناعي","d":"صيانة المصاعد","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1BeZUmbnZrKvX5w3aukT_G0tSQ5s-rD8g","t":"تدريب عملي ثالث مصاعد 2025","f":"تدريب عملي ثالث مصاعد 2025- Copy.pdf","b":"الصناعي","d":"صيانة المصاعد","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1QSv-bYb6yQYcL6rygm06bMrbYOzc-yMh","t":"علوم ثاني مصاعد ا2025","f":"علوم ثاني مصاعد ا2025.pdf","b":"الصناعي","d":"صيانة المصاعد","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1F2Ky4yhzv-9TQtoXAA3D2KoG_FauG-kl","t":"رسم ثالث مصاعد معدل2025","f":"رسم ثالث مصاعد  معدل2025.pdf","b":"الصناعي","d":"صيانة المصاعد","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"15xvCi7ALQ9F6HataDXIayBd23LOfXfcN","t":"علوم مصاعد ثالث 2025","f":"علوم مصاعد ثالث 2025.pdf","b":"الصناعي","d":"صيانة المصاعد","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1qLYbEDH6KAr_0w5mTE2ENV6XfqTp366Y","t":"علوم صناعية صيانة المصاعد الاول 2025","f":"علوم صناعية_صيانة المصاعد الاول 2025.pdf","b":"الصناعي","d":"صيانة المصاعد","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1cSq-3ctu6WAqIYRYgr8h-AtPgB3E2ioK","t":"2025عملي اول مصاعد","f":"2025عملي اول مصاعد.pdf","b":"الصناعي","d":"صيانة المصاعد","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"16X9zgZvJlXpN7ABVEg2PaUh6GO-GGsSN","t":"عملي ثالث 2025","f":"عملي ثالث 2025.pdf","b":"الصناعي","d":"الطباعة","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1rdCo8aG_GuEmmwsy4AqWvmQGMmzA0ZKh","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"الطباعة","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"11Kb2FKm0u2mZFL3fwHuvk8ZiDuadYyW8","t":"علوم ثاني طباعة 2025","f":"علوم ثاني طباعة 2025.pdf","b":"الصناعي","d":"الطباعة","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1zg0YvFRRitBe6IqCnldgRQ_bbQmaAF5d","t":"رسم ثاني طباعة 2025","f":"رسم ثاني طباعة 2025.pdf","b":"الصناعي","d":"الطباعة","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1MohpRpFujSAyM5X8CFTBigMXTMUjmHlx","t":"علوم ثالث طباعة 2025","f":"علوم ثالث طباعة 2025.pdf","b":"الصناعي","d":"الطباعة","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1d7YmpyknF76p-14Lq945kI3JHPsb-vMZ","t":"عملي اول طباعة","f":"عملي اول طباعة.pdf","b":"الصناعي","d":"الطباعة","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1XbgVwx8igUaxo8yB20tecm1hDYJ3P5vq","t":"علوم اول طباعة","f":"علوم اول طباعة.pdf","b":"الصناعي","d":"الطباعة","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1hz73KFcSxJfq4JSR70MFgKK1oXUXXnCY","t":"رسم ثالث طباعة 2025","f":"رسم ثالث طباعة 2025.pdf","b":"الصناعي","d":"الطباعة","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1Gf0Mi6UFsFHnK1DaQOZCaDhBPFcK2Fhl","t":"عملي ثاني طباعة 2025","f":"عملي ثاني طباعة 2025.pdf","b":"الصناعي","d":"الطباعة","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1lesixVhHefCiqD5emxKwEVJKosFA0QDP","t":"لحام علوم 3","f":"لحام_علوم_3.pdf","b":"الصناعي","d":"اللحام","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1fMCwja_iU3JF3LyjIjeiAAcDJLDxmAvU","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"اللحام","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1G2ZjEUjuaWyyvlaW4xUOiQtRN38Q5m2X","t":"عملي 3 لحام 2025","f":"عملي 3 لحام 2025.pdf","b":"الصناعي","d":"اللحام","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1bywc6NmdfhJEs7MG5WqzZ4BLveJ3Of_s","t":"علوم 2 لحام 2025","f":"علوم 2 لحام 2025.pdf","b":"الصناعي","d":"اللحام","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1w31KxDe1gFiO8QUv9hNLWPrFiRGqMNx6","t":"علوم اول لحام 2025","f":"علوم اول لحام 2025.pdf","b":"الصناعي","d":"اللحام","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1lrU5asqH8bZwHWIbL1GHewqpMPB6yOel","t":"رسم ثالث لحام 2025","f":"رسم ثالث لحام 2025.pdf","b":"الصناعي","d":"اللحام","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"17lp8OfLd0uAOTkFXhrICl0nMENYDN4Jh","t":"رسم ثاني لحام 2025","f":"رسم ثاني لحام 2025.pdf","b":"الصناعي","d":"اللحام","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1WbO4TfhfFk4Kgb6krJ9bQzJyJ8Z1_iSQ","t":"لحام عملي 2","f":"لحام_عملي_2.pdf","b":"الصناعي","d":"اللحام","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"17VR8qOU0KCSXgop1dMLyQlEEJvdOFgwt","t":"لحام عملي 1","f":"لحام _عملي _1.pdf","b":"الصناعي","d":"اللحام","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1Ze6ll0gc0hHIK7ICsTUzbESupSwTQMNI","t":"علوم اول مساحة 2025","f":"علوم اول مساحة 2025.pdf","b":"الصناعي","d":"المساحة","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1yerBY321aKheFgyawtxXdkynrUQDe0F7","t":"رسم ثاني مساحة 2025","f":"رسم ثاني مساحة 2025.pdf","b":"الصناعي","d":"المساحة","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1MwJmOKfPZI0O0xOCrrsUXbMG4g4cDCyg","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"المساحة","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1PKnLjjpCU3Koo9ZSUGeTV8mTCqmIZY_v","t":"2025علوم ثالث مساحة","f":"2025علوم ثالث مساحة.pdf","b":"الصناعي","d":"المساحة","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"11HnpZxA1B14As5AVaqw0DsE9lRAjuEzV","t":"علوم ثاني مساحة 2025","f":"علوم ثاني مساحة 2025.pdf","b":"الصناعي","d":"المساحة","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1OFHZBH8CtfYCjG7whR5q5pB7ELsUMJ5l","t":"عملي اول مساحة 2025","f":"عملي اول مساحة 2025.pdf","b":"الصناعي","d":"المساحة","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1KiB6cU5pbmF7aMFR_4IAz8xpDjA4-bYR","t":"2025عملي ثالث مساحة","f":"2025عملي ثالث مساحة.pdf","b":"الصناعي","d":"المساحة","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1eAuN8PZxWpvCGlT2SyLXYAHVwgrL26BS","t":"تدريب مساحة ثاني 2025","f":"تدريب مساحة ثاني 2025.pdf","b":"الصناعي","d":"المساحة","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1743A690yj6VHBgbjDc4hd4I0QxLg5-V8","t":"2025رسم ثالث مساحة","f":"2025رسم ثالث مساحة.pdf","b":"الصناعي","d":"المساحة","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1cZFCL5nd1cqJVFG8mZlvnUKN0m_l5z4w","t":"علوم معالجة مياه أول 2025","f":"علوم معالجة مياه أول 2025.pdf","b":"الصناعي","d":"معالجة المياه","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1N7hwZAfPoR0NHvxc63EIgY2gT08fGRna","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"معالجة المياه","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1YASEY1wpc9dqDb7EWygGm33uX2CV1Lme","t":"علوم ثاني معالجة 2025","f":"علوم ثاني معالجة 2025.pdf","b":"الصناعي","d":"معالجة المياه","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1zm03xtQscNMqihP86ToWsj_03HwWpJYJ","t":"عملي ثاني معالجة 2025","f":"عملي ثاني معالجة 2025.pdf","b":"الصناعي","d":"معالجة المياه","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1CPK3JUhowtx7QeyNdrEzrvOCiU2Viyne","t":"رسم ثاني معالجة 2025","f":"رسم ثاني معالجة 2025.pdf","b":"الصناعي","d":"معالجة المياه","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1tfFHSHr5gnNAbLC3uZLcR7dZ0eyZrZCA","t":"عملي ثالث معالجة 2025","f":"عملي ثالث معالجة 2025.pdf","b":"الصناعي","d":"معالجة المياه","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1FoDAUnvSki2am2b3Nhw6KjEII_n_hXmB","t":"علوم ثالث معالجة 2025","f":"علوم ثالث معالجة 2025.pdf","b":"الصناعي","d":"معالجة المياه","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1zQYLCXG5PR4pVlAnxMFfjuYqAInhUQ4d","t":"تدريب معالجة مياه أول 2025","f":"تدريب معالجة مياه أول 2025.pdf","b":"الصناعي","d":"معالجة المياه","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1aXhoOtQYgDYYlOBQCWQdLafMmnQ0WcS8","t":"رسم ثالث معالجة 2025","f":"رسم ثالث معالجة 2025.pdf","b":"الصناعي","d":"معالجة المياه","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1D93p_9Mem-3BzmxwU8I8-1UtS3o63auW","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"مكائن ومعدات","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1umZZF33Eg-yYIRc9iyRb8a02SEvgU-ph","t":"علوم مكننة ثاني 2025","f":"علوم مكننة ثاني 2025.pdf","b":"الصناعي","d":"مكائن ومعدات","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1U9OA6E8cw-Dp2I5A2-HyY4exo65G4-JF","t":"رسم3مكائن2025","f":"رسم3مكائن2025.pdf","b":"الصناعي","d":"مكائن ومعدات","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1b1b6CpgcmIw0ic_9ecB-Z2gO9_Rye4gB","t":"تدريب اول مكائن ومعدات 2025","f":"تدريب اول مكائن ومعدات 2025.pdf","b":"الصناعي","d":"مكائن ومعدات","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1Sgvq8XeBVxNXZs2A4IODPa2W-V5zeKNQ","t":"رسم ثاني مكائن ومعدات 2025","f":"رسم ثاني مكائن ومعدات 2025.pdf","b":"الصناعي","d":"مكائن ومعدات","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1FD-N1jQnomrLdzjjB_aPyZp-So_814i0","t":"التدريب العملي ثاني مكائن2025","f":"التدريب العملي ثاني مكائن2025.pdf","b":"الصناعي","d":"مكائن ومعدات","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1LM0qj157TfmjI33b2RekBb24SMbrpAk5","t":"علوم 1 مكائن 2025","f":"علوم 1 مكائن 2025.pdf","b":"الصناعي","d":"مكائن ومعدات","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"145nk-2Y-yku0xO50nfgYq0gjh51f-Cx0","t":"تدريب 3 2025مكائن","f":"تدريب 3 2025مكائن.pdf","b":"الصناعي","d":"مكائن ومعدات","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1nqJenujw0Vqyr2--40tvbGofDy9lx_AZ","t":"3 مكننةعلوم 2025صناعية","f":"3 مكننةعلوم 2025صناعية.pdf","b":"الصناعي","d":"مكائن ومعدات","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1ZU02sPhDxmXac9QA95E6Gn9CiqQrdN7f","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"ميكاترونكس سيارات","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1P5SxVEb7XWUhWYpdaKJcOF_z1Jz3PJMx","t":"علوم ثاني ميكاترونكس السيارات 2025 -","f":"علوم_ثاني_ميكاترونكس_السيارات_2025 -.pdf","b":"الصناعي","d":"ميكاترونكس سيارات","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1KfWIR4r2T4102EckFzrMWeaYC7Tu2V_R","t":"رسم صناعي ثاني ميكاترونكس سيارات2025","f":"رسم صناعي ثاني ميكاترونكس سيارات2025.pdf","b":"الصناعي","d":"ميكاترونكس سيارات","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1iClQ7Ll65QvOefdvTj-XIaq--Ujbqvsa","t":"3تدريب ميكاترونكس 2025","f":"3تدريب ميكاترونكس  2025.pdf","b":"الصناعي","d":"ميكاترونكس سيارات","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1gP_Ru_6CVMWTM60XiFDZh4knXBJD425S","t":"2025علوم صناعية 3ميكاترونكس سيارات","f":"2025علوم_صناعية_3ميكاترونكس_سيارات.pdf","b":"الصناعي","d":"ميكاترونكس سيارات","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1zkXw-NeAakMS1_GLQUjZUC6Dtz1B68RB","t":"تدريب عملي ميكاترونيكس سيارات الثاني 2025","f":"تدريب عملي ميكاترونيكس سيارات الثاني 2025.pdf","b":"الصناعي","d":"ميكاترونكس سيارات","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1-5HWbnBzA39kGjfkSHC-aNH8jIJ5uGA7","t":"علوم اول ميكاترونكس السيارات 2025 Copy","f":"علوم_اول_ميكاترونكس_السيارات_2025_Copy.pdf","b":"الصناعي","d":"ميكاترونكس سيارات","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1sxFusFGIiS0zCvm0vBKkX5F6e8bfV2CO","t":"الرسم الصناعي ثالث ميكاترونكس السيارات","f":"الرسم الصناعي ثالث ميكاترونكس السيارات.pdf","b":"الصناعي","d":"ميكاترونكس سيارات","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1SJZD0ysKHMZmYGtJyckLHElMyBn9qdqh","t":"تدريب عملي ميكاترونكس سيارات اول 2025","f":"تدريب عملي ميكاترونكس سيارات اول 2025.pdf","b":"الصناعي","d":"ميكاترونكس سيارات","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1-xw0f4uPRF8FeFAYykGd0f5iFn_PLvAT","t":"علوم اول ميكانيك 2025","f":"علوم اول ميكانيك 2025.pdf","b":"الصناعي","d":"الميكانيك","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"1QMvTT_gETUpKLSHL_xTAQP033qAzWXGf","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"الميكانيك","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1JBsee1LV2DCoW3FdvT3SYpdTi8nYJZZ1","t":"رسم ثاني ميكانيك 2025","f":"رسم ثاني ميكانيك 2025.pdf","b":"الصناعي","d":"الميكانيك","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1vsYEuRvj0iH9Qa73Kiiy7ywOcwKsEcdC","t":"رسم ثالث ميكانيك 2025","f":"رسم ثالث ميكانيك 2025.pdf","b":"الصناعي","d":"الميكانيك","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"19TBm-WG7jdxAUFEV1-wtPMRVnlX_oDGC","t":"عملي ثالث ميكانيك 2025","f":"عملي ثالث ميكانيك 2025.pdf","b":"الصناعي","d":"الميكانيك","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1ScxqXeiJlMojGGSmclHiMuMliQkYTa32","t":"علوم ثاني ميكانيك 2025","f":"علوم ثاني ميكانيك 2025.pdf","b":"الصناعي","d":"الميكانيك","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1eJc_v340OkDhOGrgpmVMdCoyWiDpxz64","t":"علوم ثالث ميكانيك 2025","f":"علوم ثالث ميكانيك 2025.pdf","b":"الصناعي","d":"الميكانيك","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1rbh7-Nsw3rm2Aj4PfRbvUgvuK7ClgMIu","t":"عملي ثاني ميكانيك 2025","f":"عملي ثاني ميكانيك 2025.pdf","b":"الصناعي","d":"الميكانيك","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1-R5GxxRLkJHxF0sKhg9Eqfs-Fa8hC7Xw","t":"عملي أول ميكانيك 2025","f":"عملي أول ميكانيك 2025.pdf","b":"الصناعي","d":"الميكانيك","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1fLBYsK6_-d7wYupK7q_L_PD9QW26V5iv","t":"علوم أول نجارة 2025","f":"علوم أول نجارة 2025.pdf","b":"الصناعي","d":"النجارة","s":"الأول","k":"علوم","e":"PDF","z":0},{"id":"14VhaswK7jM6H3i2Zo-0I7UrOeTt-ONin","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"النجارة","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"10b3bsjn-ptxubu-nrtTsZny4gCeBBpzC","t":"رسم ثالث نجارة 2025","f":"رسم ثالث نجارة 2025.pdf","b":"الصناعي","d":"النجارة","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1fVsc1NibVTADTo1ip-qtL1kcHPkuUTFM","t":"رسم ثاني نجارة 2025","f":"رسم ثاني نجارة 2025.pdf","b":"الصناعي","d":"النجارة","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"1cGi8VyNDhSgs0sFKNxMrigsIREjjiUMj","t":"علوم ثاني نجارة 2025","f":"علوم ثاني نجارة 2025.pdf","b":"الصناعي","d":"النجارة","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1UYrjzgnb8VkeUqzQxL8ggaT7NDbykVhj","t":"عملي ثاني نجارة 2025","f":"عملي ثاني نجارة 2025.pdf","b":"الصناعي","d":"النجارة","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1piBy3Xp3bKe3QQKVvRNAWZ10K---eLjb","t":"علوم ثالث نجارة 2025","f":"علوم ثالث نجارة 2025.pdf","b":"الصناعي","d":"النجارة","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1KVBRI2zk4wD94pQkLkeGFOkf27a_epR6","t":"عملي ثالث نجارة 2025","f":"عملي ثالث نجارة 2025.pdf","b":"الصناعي","d":"النجارة","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1cM8TVSKEd7pJ_CrwQc-VYUfKvjosoCtg","t":"عملي أول نجارة 2025","f":"عملي أول نجارة 2025.pdf","b":"الصناعي","d":"النجارة","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1Db9eGw6LtxlniosDQ6qW-BwA0V5oai9i","t":"رسم ثاني نسيج 2025","f":"رسم ثاني نسيج 2025.pdf","b":"الصناعي","d":"النسيج","s":"الثاني","k":"رسم","e":"PDF","z":0},{"id":"13io48axHK48p6m8aAiKi1sRRvCd0IpoT","t":"رسم اول صناعي وديكور 2025","f":"رسم اول صناعي وديكور 2025.pdf","b":"الصناعي","d":"النسيج","s":"الأول","k":"رسم","e":"PDF","z":0},{"id":"1u_kWJ9_8WcRliIgdO5VLi0wOza12KQYm","t":"عملي اول نسيج 2025","f":"عملي اول نسيج 2025.pdf","b":"الصناعي","d":"النسيج","s":"الأول","k":"عملي","e":"PDF","z":0},{"id":"1L0lb4yJIOsVF7uR-sWcZPuc-v97Rrc6q","t":"عملي ثاني نسيج 2025","f":"عملي ثاني نسيج 2025.pdf","b":"الصناعي","d":"النسيج","s":"الثاني","k":"عملي","e":"PDF","z":0},{"id":"1W7OKj2e2_AsQgGGCqJMN1J-lrAfMzO93","t":"عملي نسيج ثالث 2025","f":"عملي نسيج ثالث 2025.pdf","b":"الصناعي","d":"النسيج","s":"الثالث","k":"عملي","e":"PDF","z":0},{"id":"1wO3bJOTHr2aJ8saS51YPOQ10l9H_xLCw","t":"علوم نسيج ثالث 2025","f":"علوم نسيج ثالث 2025.pdf","b":"الصناعي","d":"النسيج","s":"الثالث","k":"علوم","e":"PDF","z":0},{"id":"1WozmN-pa7F7gsCd9AdsxH-w3HjuPit6p","t":"رسم ثالث نسيج 2012","f":"رسم ثالث نسيج 2012.pdf","b":"الصناعي","d":"النسيج","s":"الثالث","k":"رسم","e":"PDF","z":0},{"id":"1r89LTXJb7heyU_i8LC8TzPsFp4In7NRd","t":"علوم نسيج ثاني 2014","f":"علوم نسيج ثاني 2014.pdf","b":"الصناعي","d":"النسيج","s":"الثاني","k":"علوم","e":"PDF","z":0},{"id":"1R47HHr14K-fu4ldRFE1kaTF18DEPhu3w","t":"علوم نسيج اول","f":"علوم نسيج اول.pdf","b":"الصناعي","d":"النسيج","s":"الأول","k":"علوم","e":"PDF","z":0}];
+
+    const BRANCH_META = {
+      'الصناعي': { desc: '26 قسماً صناعياً وتقنياً شاملاً لمواد العلوم والعملي والرسم', icon: 'cog', color: '#0f4c5c' },
+      'الحاسوب وتقنية المعلومات': { desc: 'الذكاء الاصطناعي، الأمن السيبراني، الشبكات، الصيانة والإدارة الإلكترونية', icon: 'cpu', color: '#1d4ed8' },
+      'التجاري': { desc: 'الإدارة، المحاسبة، والمالية والمصرفية لجميع المراحل', icon: 'briefcase', color: '#047857' },
+      'الزراعي': { desc: 'المكننة، المحاصيل، تربية الحيوان والدواجن والأسماك والنحل', icon: 'sprout', color: '#15803d' },
+      'السياحة والفندقة': { desc: 'الإسكان الفندقي، الإدارة السياحية، الضيافة ومناهج اليونسكو', icon: 'compass', color: '#b45309' },
+      'الفنون التطبيقية': { desc: 'قسما الفنون الأسرية والديكور للمراحل الثلاث', icon: 'palette', color: '#be185d' },
+      'العلوم الرياضية': { desc: 'التدريب الرياضي، البايوميكانيك، التعلم الحركي والتطبيقات العملية', icon: 'activity', color: '#0369a1' },
+      'اللغة الانكليزية': { desc: 'مناهج اللغة الإنكليزية التخصصية لستة فروع مهنية', icon: 'languages', color: '#4338ca' },
+      'الرياضيات': { desc: 'كتب الرياضيات للصناعي والتجاري والزراعي والفنون', icon: 'sigma', color: '#6d28d9' },
+      'الطبيعيات': { desc: 'الفيزياء التطبيقية والطبيعيات للمراحل الثلاث', icon: 'atom', color: '#0e7490' },
+      'اللغة العربية': { desc: 'مناهج اللغة العربية الموحدة للتعليم المهني 2025', icon: 'book', color: '#9a3412' },
+      'تطبيقات الحاسوب العام': { desc: 'تطبيقات الحاسوب العامة لجميع فروع التعليم المهني', icon: 'monitor', color: '#334155' },
+    };
+
+    const BRANCH_ORDER = Object.keys(BRANCH_META);
+
+    function iconSvg(name, cls = 'w-5 h-5') {
+      const paths = {
+        cog: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M4.93 4.93l2.12 2.12m9.9 9.9 2.12 2.12M2 12h3m14 0h3M4.93 19.07l2.12-2.12m9.9-9.9 2.12-2.12"/>',
+        cpu: '<rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3m6-3v3M9 20v3m6-3v3M20 9h3m-3 6h3M1 9h3m-3 6h3"/>',
+        briefcase: '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+        sprout: '<path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/>',
+        compass: '<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>',
+        palette: '<circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>',
+        activity: '<polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>',
+        languages: '<path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/>',
+        sigma: '<path d="M18 7V4H6l6 8-6 8h12v-3"/>',
+        atom: '<circle cx="12" cy="12" r="1"/><path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z"/><path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z"/>',
+        book: '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>',
+        monitor: '<rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>',
+      };
+      return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || paths.book}</svg>`;
+    }
+
+    // Safe localStorage helpers
+    const storage = {
+      get(key, fallback) {
+        try {
+          const val = localStorage.getItem(key);
+          return val ? JSON.parse(val) : fallback;
+        } catch (e) { return fallback; }
+      },
+      set(key, val) {
+        try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+      }
+    };
+
+    // App State
+    const state = {
+      view: 'home',
+      theme: storage.get('vlib_theme', 'light'),
+      fontScale: storage.get('vlib_font', '1'),
+      layout: storage.get('vlib_layout', 'grid'),
+      bookmarks: storage.get('vlib_bookmarks', []),
+      history: storage.get('vlib_history', []),
+      drillBranch: null,
+      drillDept: null,
+      drillStage: '',
+      filterSearch: '',
+      filterBranch: '',
+      filterDept: '',
+      filterStage: '',
+      filterType: '',
+      pageLimit: 48,
+      activeBookId: null,
+      confirmCallback: null,
+      modalExpanded: false,
+    };
+
+    // Arabic text normalization for smart search
+    function normalizeAr(str) {
+      return String(str || '')
+        .toLowerCase()
+        .replace(/[ً-ٰٟ]/g, '')
+        .replace(/[إأآا]/g, 'ا')
+        .replace(/ى/g, 'ي')
+        .replace(/ة/g, 'ه')
+        .replace(/ؤ/g, 'و')
+        .replace(/ئ/g, 'ي')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    // Precompute normalized search strings
+    BOOKS.forEach(b => {
+      b._n = normalizeAr(`${b.t} ${b.b} ${b.d} ${b.s} ${b.k} ${b.f}`);
+    });
+
+    const BOOKS_BY_ID = new Map(BOOKS.map(b => [b.id, b]));
+
+    function formatSize(bytes) {
+      if (!bytes || bytes <= 0) return '';
+      const mb = bytes / (1024 * 1024);
+      if (mb >= 1) return `${mb.toFixed(1)} MB`;
+      return `${Math.round(bytes / 1024)} KB`;
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, m => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      })[m]);
+    }
+
+    function previewUrl(id) { return `https://drive.google.com/file/d/${id}/preview`; }
+    function viewUrl(id) { return `https://drive.google.com/file/d/${id}/view?usp=drivesdk`; }
+    function downloadUrl(id) { return `https://drive.google.com/uc?export=download&id=${id}`; }
+
+    // Toast
+    function showToast(msg, type = 'info') {
+      const wrap = document.getElementById('toastContainer');
+      const el = document.createElement('div');
+      const colors = type === 'success' ? 'bg-emerald-700 text-white' : type === 'error' ? 'bg-red-600 text-white' : 'bg-slate-900 text-white';
+      el.className = `pointer-events-auto rounded-xl px-4 py-2.5 text-xs font-bold shadow-xl text-center fade-in ${colors}`;
+      el.textContent = msg;
+      wrap.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transition = 'opacity 0.25s ease';
+        setTimeout(() => el.remove(), 260);
+      }, 2400);
+    }
+
+    // Copy with fallback
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('تم نسخ رابط الكتاب', 'success')).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('تم نسخ رابط الكتاب', 'success');
+      } catch (e) {
+        showToast('تعذّر نسخ الرابط، افتحه من زر Drive', 'error');
+      }
+      ta.remove();
+    }
+
+    // Apply theme / font
+    function applyAppearance() {
+      const html = document.documentElement;
+      html.setAttribute('data-theme', state.theme);
+      html.classList.toggle('dark', state.theme === 'dark');
+      html.style.setProperty('--font-scale', state.fontScale);
+
+      document.querySelectorAll('.setting-theme-btn').forEach(btn => {
+        const active = btn.dataset.setTheme === state.theme;
+        btn.style.borderColor = active ? 'var(--accent)' : 'transparent';
+        btn.classList.toggle('accent-bg', active);
+      });
+      document.querySelectorAll('.setting-font-btn').forEach(btn => {
+        const active = String(btn.dataset.setFont) === String(state.fontScale);
+        btn.style.borderColor = active ? 'var(--accent)' : 'transparent';
+        btn.classList.toggle('accent-bg', active);
+      });
+      document.querySelectorAll('.setting-view-btn').forEach(btn => {
+        const active = btn.dataset.setView === state.layout;
+        btn.style.borderColor = active ? 'var(--accent)' : 'transparent';
+        btn.classList.toggle('accent-bg', active);
+      });
+      const vg = document.getElementById('viewGridBtn');
+      const vl = document.getElementById('viewListBtn');
+      if (vg && vl) {
+        vg.classList.toggle('accent-bg', state.layout === 'grid');
+        vl.classList.toggle('accent-bg', state.layout === 'list');
+      }
+      const themeIcon = document.getElementById('themeIcon');
+      if (themeIcon) {
+        themeIcon.innerHTML = state.theme === 'dark'
+          ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>'
+          : '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>';
+      }
+    }
+
+    // Update counts
+    function updateCounts() {
+      const uniqueDepts = new Set(BOOKS.map(b => `${b.b}::${b.d}`));
+      document.getElementById('statBooks').textContent = BOOKS.length;
+      document.getElementById('statBranches').textContent = BRANCH_ORDER.length;
+      document.getElementById('statDepts').textContent = uniqueDepts.size;
+      document.getElementById('statBookmarks').textContent = state.bookmarks.length;
+      document.getElementById('navBookmarkCount').textContent = state.bookmarks.length;
+      document.getElementById('navBookmarkCountMob').textContent = state.bookmarks.length;
+    }
+
+    // Switch top-level view
+    function switchView(name) {
+      state.view = name;
+      ['home', 'branches', 'all', 'bookmarks', 'history'].forEach(v => {
+        const el = document.getElementById(`view-${v}`);
+        if (el) el.classList.toggle('hidden', v !== name);
+      });
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const active = btn.dataset.nav === name;
+        btn.classList.toggle('accent-bg', active);
+        btn.classList.toggle('text-muted', !active);
+      });
+      if (name === 'home') renderHome();
+      if (name === 'branches') renderBranchesView();
+      if (name === 'all') renderAllBooks();
+      if (name === 'bookmarks') renderBookmarks();
+      if (name === 'history') renderHistory();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Render Book Card or Row
+    function renderBookMarkup(book, layout = state.layout, extraNote = '') {
+      const isFav = state.bookmarks.includes(book.id);
+      const sizeText = formatSize(book.z);
+      const extClass = book.e === 'DOCX' ? 'badge-docx' : 'badge-pdf';
+
+      if (layout === 'list') {
+        return `
+          <div class="surface card-hover rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0 flex-1 space-y-1 cursor-pointer" data-open-book="${book.id}">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded ${extClass}">${book.e}</span>
+                <h4 class="font-bold text-sm leading-snug">${escapeHtml(book.t)}</h4>
+              </div>
+              <div class="flex items-center gap-2 flex-wrap text-xs text-muted">
+                <span>${escapeHtml(book.b)}</span>
+                <span class="opacity-40">•</span>
+                <span>${escapeHtml(book.d)}</span>
+                <span class="opacity-40">•</span>
+                <span>الصف: ${escapeHtml(book.s)}</span>
+                ${book.k !== 'عام' ? `<span class="opacity-40">•</span><span class="accent-text font-semibold">${escapeHtml(book.k)}</span>` : ''}
+                ${sizeText ? `<span class="opacity-40">•</span><span dir="ltr">${sizeText}</span>` : ''}
+                ${extraNote ? `<span class="opacity-40">•</span><span>${escapeHtml(extraNote)}</span>` : ''}
+              </div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" data-open-book="${book.id}" class="px-3 py-1.5 rounded-lg accent-bg text-xs font-bold hover:opacity-90 transition">معاينة</button>
+              <a href="${downloadUrl(book.id)}" target="_blank" rel="noopener noreferrer" title="تحميل مباشر" class="p-1.5 rounded-lg surface-muted hover:opacity-90 transition">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </a>
+              <button type="button" data-toggle-bookmark="${book.id}" title="${isFav ? 'إزالة من المفضلة' : 'إضافة للمفضلة'}" class="p-1.5 rounded-lg surface-muted transition ${isFav ? 'text-amber-500' : 'text-muted hover:text-amber-500'}">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <article class="surface card-hover rounded-2xl p-4 flex flex-col justify-between gap-3 h-full">
+          <div class="space-y-2.5 cursor-pointer" data-open-book="${book.id}">
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-md ${extClass}">${book.e}</span>
+                <span class="text-[10px] font-semibold px-2 py-0.5 rounded-md surface-muted text-muted">${escapeHtml(book.s)}</span>
+                ${book.k !== 'عام' ? `<span class="text-[10px] font-semibold px-2 py-0.5 rounded-md accent-bg">${escapeHtml(book.k)}</span>` : ''}
+              </div>
+              <button type="button" data-toggle-bookmark="${book.id}" title="${isFav ? 'إزالة من المفضلة' : 'إضافة للمفضلة'}" class="p-1.5 -mt-1 -ml-1 rounded-lg transition shrink-0 ${isFav ? 'text-amber-500' : 'text-muted hover:text-amber-500'}">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+              </button>
+            </div>
+            <h4 class="font-bold text-sm leading-relaxed line-clamp-2">${escapeHtml(book.t)}</h4>
+            <div class="text-xs text-muted space-y-0.5">
+              <div class="truncate">${escapeHtml(book.b)}</div>
+              <div class="truncate font-medium opacity-90">${escapeHtml(book.d)}</div>
+              ${sizeText || extraNote ? `<div class="text-[11px] opacity-80 pt-0.5">${sizeText ? `<span dir="ltr">${sizeText}</span>` : ''}${sizeText && extraNote ? ' • ' : ''}${escapeHtml(extraNote)}</div>` : ''}
+            </div>
+          </div>
+          <div class="flex items-center gap-2 pt-2 border-t border-[var(--border-soft)]">
+            <button type="button" data-open-book="${book.id}" class="flex-1 py-2 rounded-xl accent-bg text-xs font-bold hover:opacity-90 transition">
+              معاينة وقراءة
+            </button>
+            <a href="${downloadUrl(book.id)}" target="_blank" rel="noopener noreferrer" title="تحميل مباشر" class="px-3 py-2 rounded-xl surface-muted hover:opacity-90 transition text-xs font-semibold flex items-center gap-1">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              تحميل
+            </a>
+          </div>
+        </article>
+      `;
+    }
+
+    // Home View
+    function renderHome() {
+      updateCounts();
+      const grid = document.getElementById('homeBranchesGrid');
+      const counts = {};
+      const deptsByBranch = {};
+      BOOKS.forEach(b => {
+        counts[b.b] = (counts[b.b] || 0) + 1;
+        if (!deptsByBranch[b.b]) deptsByBranch[b.b] = new Set();
+        deptsByBranch[b.b].add(b.d);
+      });
+
+      grid.innerHTML = BRANCH_ORDER.map(name => {
+        const m = BRANCH_META[name];
+        const count = counts[name] || 0;
+        const dCount = deptsByBranch[name] ? deptsByBranch[name].size : 0;
+        return `
+          <button type="button" data-open-branch="${escapeHtml(name)}" class="surface card-hover rounded-2xl p-4 text-right flex flex-col gap-3 h-full">
+            <div class="flex items-start justify-between gap-3 w-full">
+              <div class="w-11 h-11 rounded-xl flex items-center justify-center text-white shrink-0 shadow-sm" style="background:${m.color}">
+                ${iconSvg(m.icon, 'w-5 h-5')}
+              </div>
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full surface-muted text-muted">${count} كتاب</span>
+            </div>
+            <div class="space-y-1 flex-1">
+              <h3 class="font-extrabold text-base">${escapeHtml(name)}</h3>
+              <p class="text-xs text-muted leading-relaxed">${escapeHtml(m.desc)}</p>
+            </div>
+            <div class="text-[11px] font-semibold accent-text flex items-center justify-between w-full pt-2 border-t border-[var(--border-soft)]">
+              <span>${dCount > 1 ? `${dCount} أقسام وتخصصات` : 'تصفح الكتب'}</span>
+              <span>←</span>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      // Continue reading
+      const crSec = document.getElementById('continueReadingSection');
+      const crList = document.getElementById('continueReadingList');
+      const recent = state.history.map(h => ({ ...h, book: BOOKS_BY_ID.get(h.id) })).filter(x => x.book).slice(0, 3);
+      if (recent.length > 0) {
+        crSec.classList.remove('hidden');
+        crList.innerHTML = recent.map(x => renderBookMarkup(x.book, 'list', formatTimeAgo(x.ts))).join('');
+      } else {
+        crSec.classList.add('hidden');
+      }
+    }
+
+    // Branch Drill-down View
+    function renderBranchesView() {
+      const bc = document.getElementById('branchBreadcrumb');
+      const area = document.getElementById('branchContentArea');
+
+      const crumbs = [`<button type="button" data-drill-reset class="font-bold accent-text hover:underline">كل الفروع</button>`];
+      if (state.drillBranch) {
+        crumbs.push(`<span class="text-muted">/</span>`);
+        crumbs.push(`<button type="button" data-drill-branch="${escapeHtml(state.drillBranch)}" class="font-bold ${state.drillDept ? 'accent-text hover:underline' : ''}">${escapeHtml(state.drillBranch)}</button>`);
+      }
+      if (state.drillDept) {
+        crumbs.push(`<span class="text-muted">/</span>`);
+        crumbs.push(`<span class="font-bold">${escapeHtml(state.drillDept)}</span>`);
+      }
+      bc.innerHTML = crumbs.join('');
+
+      if (!state.drillBranch) {
+        const counts = {};
+        const dSets = {};
+        BOOKS.forEach(b => {
+          counts[b.b] = (counts[b.b] || 0) + 1;
+          (dSets[b.b] = dSets[b.b] || new Set()).add(b.d);
+        });
+        area.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            ${BRANCH_ORDER.map(name => {
+              const m = BRANCH_META[name];
+              return `
+                <button type="button" data-open-branch="${escapeHtml(name)}" class="surface card-hover rounded-2xl p-5 text-right flex items-center gap-4">
+                  <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-white shrink-0" style="background:${m.color}">
+                    ${iconSvg(m.icon, 'w-6 h-6')}
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <div class="font-extrabold text-base truncate">${escapeHtml(name)}</div>
+                    <div class="text-xs text-muted mt-0.5">${counts[name] || 0} كتاب • ${dSets[name] ? dSets[name].size : 0} قسم</div>
+                  </div>
+                  <span class="accent-text font-bold">←</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        `;
+        return;
+      }
+
+      const branchBooks = BOOKS.filter(b => b.b === state.drillBranch);
+      const depts = [...new Set(branchBooks.map(b => b.d))];
+
+      // Auto-select if only 1 department
+      if (!state.drillDept && depts.length === 1) {
+        state.drillDept = depts[0];
+        return renderBranchesView();
+      }
+
+      if (!state.drillDept) {
+        area.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5">
+            ${depts.map(d => {
+              const cnt = branchBooks.filter(b => b.d === d).length;
+              return `
+                <button type="button" data-open-dept="${escapeHtml(d)}" class="surface card-hover rounded-2xl p-4 text-right flex items-center justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="font-bold text-sm truncate">${escapeHtml(d)}</div>
+                    <div class="text-xs text-muted mt-0.5">${cnt} كتاب</div>
+                  </div>
+                  <span class="w-8 h-8 rounded-xl accent-bg flex items-center justify-center font-bold text-xs shrink-0">←</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        `;
+        return;
+      }
+
+      const deptBooks = branchBooks.filter(b => b.d === state.drillDept);
+      const stages = ['الأول', 'الثاني', 'الثالث', 'عام'].filter(st => deptBooks.some(b => b.s === st));
+      const filtered = state.drillStage ? deptBooks.filter(b => b.s === state.drillStage) : deptBooks;
+
+      const stageChips = stages.length > 1 ? `
+        <div class="flex items-center gap-2 flex-wrap mb-4">
+          <button type="button" data-drill-stage="" class="px-3.5 py-1.5 rounded-full text-xs font-bold transition ${!state.drillStage ? 'hero-gradient text-white shadow' : 'surface-muted text-muted hover:opacity-90'}">كل المراحل (${deptBooks.length})</button>
+          ${stages.map(st => {
+            const c = deptBooks.filter(b => b.s === st).length;
+            return `<button type="button" data-drill-stage="${st}" class="px-3.5 py-1.5 rounded-full text-xs font-bold transition ${state.drillStage === st ? 'hero-gradient text-white shadow' : 'surface-muted text-muted hover:opacity-90'}">الصف ${st} (${c})</button>`;
+          }).join('')}
+        </div>
+      ` : '';
+
+      const gridClass = state.layout === 'list' ? 'space-y-2.5' : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5';
+      area.innerHTML = `
+        ${stageChips}
+        <div class="${gridClass}">
+          ${filtered.map(b => renderBookMarkup(b, state.layout)).join('')}
+        </div>
+      `;
+    }
+
+    // Filter selects population
+    function populateBranchSelect() {
+      const sel = document.getElementById('filterBranch');
+      sel.innerHTML = '<option value="">كل الفروع</option>' + BRANCH_ORDER.map(b => `<option value="${escapeHtml(b)}">${escapeHtml(b)}</option>`).join('');
+    }
+    function populateDeptSelect() {
+      const sel = document.getElementById('filterDept');
+      const source = state.filterBranch ? BOOKS.filter(b => b.b === state.filterBranch) : BOOKS;
+      const depts = [...new Set(source.map(b => b.d))].sort((a, b) => a.localeCompare(b, 'ar'));
+      sel.innerHTML = '<option value="">كل الأقسام</option>' + depts.map(d => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join('');
+      if (state.filterDept && !depts.includes(state.filterDept)) state.filterDept = '';
+      sel.value = state.filterDept;
+    }
+
+    // All Books Filter View
+    function renderAllBooks() {
+      const q = normalizeAr(state.filterSearch);
+      const tokens = q ? q.split(' ').filter(Boolean) : [];
+      const matches = BOOKS.filter(b => {
+        if (state.filterBranch && b.b !== state.filterBranch) return false;
+        if (state.filterDept && b.d !== state.filterDept) return false;
+        if (state.filterStage && b.s !== state.filterStage) return false;
+        if (state.filterType && b.k !== state.filterType) return false;
+        if (tokens.length && !tokens.every(tok => b._n.includes(tok))) return false;
+        return true;
+      });
+
+      document.getElementById('resultsCounter').textContent = `عرض ${Math.min(matches.length, state.pageLimit)} من أصل ${matches.length} نتيجة`;
+      const container = document.getElementById('booksContainer');
+      const loadMoreWrap = document.getElementById('loadMoreWrap');
+
+      if (matches.length === 0) {
+        container.innerHTML = `
+          <div class="surface rounded-2xl p-10 text-center space-y-2">
+            <div class="text-base font-bold">لا توجد نتائج مطابقة</div>
+            <p class="text-xs text-muted">جرّب تعديل كلمات البحث أو إزالة بعض الفلاتر.</p>
+          </div>
+        `;
+        loadMoreWrap.classList.add('hidden');
+        return;
+      }
+
+      const slice = matches.slice(0, state.pageLimit);
+      const gridClass = state.layout === 'list' ? 'space-y-2.5' : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5';
+      container.innerHTML = `<div class="${gridClass}">${slice.map(b => renderBookMarkup(b, state.layout)).join('')}</div>`;
+      loadMoreWrap.classList.toggle('hidden', matches.length <= state.pageLimit);
+    }
+
+    // Bookmarks View
+    function renderBookmarks() {
+      const container = document.getElementById('bookmarksContainer');
+      const list = state.bookmarks.map(id => BOOKS_BY_ID.get(id)).filter(Boolean);
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div class="surface rounded-2xl p-12 text-center space-y-3">
+            <div class="w-12 h-12 rounded-2xl surface-muted mx-auto flex items-center justify-center text-muted">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+            </div>
+            <div class="font-bold text-base">قائمة المفضلة فارغة حالياً</div>
+            <p class="text-xs text-muted max-w-sm mx-auto">اضغط على أيقونة الحفظ بجانب أي كتاب لإضافته هنا والعودة إليه بسرعة لاحقاً.</p>
+            <button type="button" data-nav="all" class="mt-2 px-5 py-2.5 rounded-xl hero-gradient text-white text-xs font-bold">تصفح الكتب</button>
+          </div>
+        `;
+        return;
+      }
+      const gridClass = state.layout === 'list' ? 'space-y-2.5' : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5';
+      container.innerHTML = `<div class="${gridClass}">${list.map(b => renderBookMarkup(b, state.layout)).join('')}</div>`;
+    }
+
+    function formatTimeAgo(ts) {
+      const diff = Math.floor((Date.now() - ts) / 1000);
+      if (diff < 60) return 'قبل لحظات';
+      if (diff < 3600) return `قبل ${Math.floor(diff / 60)} د`;
+      if (diff < 86400) return `قبل ${Math.floor(diff / 3600)} س`;
+      return new Date(ts).toLocaleDateString('ar-IQ');
+    }
+
+    // History View
+    function renderHistory() {
+      const container = document.getElementById('historyContainer');
+      const list = state.history.map(h => ({ ...h, book: BOOKS_BY_ID.get(h.id) })).filter(x => x.book);
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div class="surface rounded-2xl p-12 text-center space-y-2">
+            <div class="font-bold text-base">لا يوجد سجل قراءة بعد</div>
+            <p class="text-xs text-muted">ستظهر هنا الكتب التي تفتحها للمعاينة أو القراءة تلقائياً.</p>
+          </div>
+        `;
+        return;
+      }
+      container.innerHTML = `<div class="space-y-2.5">${list.map(x => renderBookMarkup(x.book, 'list', formatTimeAgo(x.ts))).join('')}</div>`;
+    }
+
+    // Toggle Bookmark
+    function toggleBookmark(id) {
+      const idx = state.bookmarks.indexOf(id);
+      if (idx >= 0) {
+        state.bookmarks.splice(idx, 1);
+        showToast('تمت إزالة الكتاب من المفضلة');
+      } else {
+        state.bookmarks.unshift(id);
+        showToast('تمت إضافة الكتاب إلى المفضلة', 'success');
+      }
+      storage.set('vlib_bookmarks', state.bookmarks);
+      updateCounts();
+      if (state.activeBookId === id) syncModalBookmarkBtn();
+      if (state.view === 'home') renderHome();
+      if (state.view === 'branches') renderBranchesView();
+      if (state.view === 'all') renderAllBooks();
+      if (state.view === 'bookmarks') renderBookmarks();
+      if (state.view === 'history') renderHistory();
+    }
+
+    function syncModalBookmarkBtn() {
+      if (!state.activeBookId) return;
+      const isFav = state.bookmarks.includes(state.activeBookId);
+      const btn = document.getElementById('modalBookmarkBtn');
+      const lbl = document.getElementById('modalBookmarkLabel');
+      btn.classList.toggle('text-amber-500', isFav);
+      lbl.textContent = isFav ? 'محفوظ في المفضلة' : 'إضافة للمفضلة';
+    }
+
+    // Open Preview Modal
+    function openBookModal(id) {
+      const book = BOOKS_BY_ID.get(id);
+      if (!book) return;
+      state.activeBookId = id;
+
+      // Record reading history
+      state.history = [{ id, ts: Date.now() }, ...state.history.filter(h => h.id !== id)].slice(0, 40);
+      storage.set('vlib_history', state.history);
+
+      document.getElementById('modalBookTitle').textContent = book.t;
+      const badge = document.getElementById('modalFileBadge');
+      badge.textContent = book.e;
+      badge.className = `text-[11px] font-bold px-2 py-0.5 rounded-md ${book.e === 'DOCX' ? 'badge-docx' : 'badge-pdf'}`;
+
+      const sizeText = formatSize(book.z);
+      document.getElementById('modalBookMeta').textContent = `${book.b} • ${book.d} • الصف: ${book.s}${sizeText ? ` • ${sizeText}` : ''}`;
+      document.getElementById('modalDownloadBtn').href = downloadUrl(book.id);
+      document.getElementById('modalDriveBtn').href = viewUrl(book.id);
+      syncModalBookmarkBtn();
+
+      const loader = document.getElementById('iframeLoader');
+      const iframe = document.getElementById('modalIframe');
+      loader.style.display = 'flex';
+      iframe.src = previewUrl(book.id);
+
+      const modal = document.getElementById('previewModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBookModal() {
+      const modal = document.getElementById('previewModal');
+      const iframe = document.getElementById('modalIframe');
+      iframe.src = 'about:blank';
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+      state.activeBookId = null;
+      if (state.view === 'home') renderHome();
+    }
+
+    // In-page Confirm Modal
+    function openConfirm(title, message, onConfirm) {
+      document.getElementById('confirmTitle').textContent = title;
+      document.getElementById('confirmMessage').textContent = message;
+      state.confirmCallback = onConfirm;
+      const m = document.getElementById('confirmModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeConfirm() {
+      state.confirmCallback = null;
+      const m = document.getElementById('confirmModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    // Event Wiring
+    document.getElementById('brandBtn').addEventListener('click', () => switchView('home'));
+
+    document.getElementById('quickSearchBtn').addEventListener('click', () => {
+      switchView('all');
+      setTimeout(() => document.getElementById('filterSearch').focus(), 120);
+    });
+
+    document.getElementById('themeQuickBtn').addEventListener('click', () => {
+      const order = ['light', 'dark', 'sepia'];
+      state.theme = order[(order.indexOf(state.theme) + 1) % order.length];
+      storage.set('vlib_theme', state.theme);
+      applyAppearance();
+    });
+
+    // Settings Modal
+    const settingsModal = document.getElementById('settingsModal');
+    document.getElementById('openSettingsBtn').addEventListener('click', () => {
+      settingsModal.classList.remove('hidden');
+      settingsModal.classList.add('flex');
+    });
+    document.getElementById('closeSettingsBtn').addEventListener('click', () => {
+      settingsModal.classList.add('hidden');
+      settingsModal.classList.remove('flex');
+    });
+    settingsModal.addEventListener('click', e => {
+      if (e.target === settingsModal) {
+        settingsModal.classList.add('hidden');
+        settingsModal.classList.remove('flex');
+      }
+    });
+
+    document.querySelectorAll('.setting-theme-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.theme = btn.dataset.setTheme;
+        storage.set('vlib_theme', state.theme);
+        applyAppearance();
+      });
+    });
+    document.querySelectorAll('.setting-font-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.fontScale = btn.dataset.setFont;
+        storage.set('vlib_font', state.fontScale);
+        applyAppearance();
+      });
+    });
+    document.querySelectorAll('.setting-view-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.layout = btn.dataset.setView;
+        storage.set('vlib_layout', state.layout);
+        applyAppearance();
+        if (state.view === 'all') renderAllBooks();
+        if (state.view === 'branches') renderBranchesView();
+        if (state.view === 'bookmarks') renderBookmarks();
+      });
+    });
+
+    // Preview Modal controls
+    document.getElementById('closeModalBtn').addEventListener('click', closeBookModal);
+    document.getElementById('previewModal').addEventListener('click', e => {
+      if (e.target === document.getElementById('previewModal')) closeBookModal();
+    });
+    document.getElementById('modalIframe').addEventListener('load', () => {
+      if (state.activeBookId) {
+        document.getElementById('iframeLoader').style.display = 'none';
+      }
+    });
+    document.getElementById('modalBookmarkBtn').addEventListener('click', () => {
+      if (state.activeBookId) toggleBookmark(state.activeBookId);
+    });
+    document.getElementById('modalCopyBtn').addEventListener('click', () => {
+      if (state.activeBookId) copyText(viewUrl(state.activeBookId));
+    });
+    document.getElementById('modalFullscreenBtn').addEventListener('click', () => {
+      state.modalExpanded = !state.modalExpanded;
+      const dlg = document.getElementById('previewDialog');
+      dlg.classList.toggle('max-w-5xl', !state.modalExpanded);
+      dlg.classList.toggle('max-w-full', state.modalExpanded);
+      dlg.classList.toggle('h-[92vh]', !state.modalExpanded);
+      dlg.classList.toggle('h-[98vh]', state.modalExpanded);
+    });
+
+    // Confirm modal controls
+    document.getElementById('confirmCancelBtn').addEventListener('click', closeConfirm);
+    document.getElementById('confirmOkBtn').addEventListener('click', () => {
+      if (state.confirmCallback) state.confirmCallback();
+      closeConfirm();
+    });
+
+    function requestClearBookmarks() {
+      if (!state.bookmarks.length) return showToast('المفضلة فارغة بالفعل');
+      openConfirm('مسح المفضلة', 'هل أنت متأكد من إزالة جميع الكتب المحفوظة في المفضلة؟', () => {
+        state.bookmarks = [];
+        storage.set('vlib_bookmarks', []);
+        updateCounts();
+        if (state.view === 'bookmarks') renderBookmarks();
+        if (state.view === 'home') renderHome();
+        showToast('تم مسح المفضلة', 'success');
+      });
+    }
+    function requestClearHistory() {
+      if (!state.history.length) return showToast('السجل فارغ بالفعل');
+      openConfirm('مسح سجل القراءة', 'هل أنت متأكد من مسح سجل الكتب المفتوحة؟', () => {
+        state.history = [];
+        storage.set('vlib_history', []);
+        if (state.view === 'history') renderHistory();
+        if (state.view === 'home') renderHome();
+        showToast('تم مسح سجل القراءة', 'success');
+      });
+    }
+    document.getElementById('clearBookmarksPageBtn').addEventListener('click', requestClearBookmarks);
+    document.getElementById('settingsClearBookmarksBtn').addEventListener('click', requestClearBookmarks);
+    document.getElementById('clearHistoryPageBtn').addEventListener('click', requestClearHistory);
+    document.getElementById('settingsClearHistoryBtn').addEventListener('click', requestClearHistory);
+
+    // Hero search
+    function runHeroSearch() {
+      state.filterSearch = document.getElementById('heroSearchInput').value;
+      document.getElementById('filterSearch').value = state.filterSearch;
+      state.pageLimit = 48;
+      switchView('all');
+    }
+    document.getElementById('heroSearchBtn').addEventListener('click', runHeroSearch);
+    document.getElementById('heroSearchInput').addEventListener('keydown', e => {
+      if (e.key === 'Enter') runHeroSearch();
+    });
+
+    // Filters
+    document.getElementById('filterSearch').addEventListener('input', e => {
+      state.filterSearch = e.target.value;
+      state.pageLimit = 48;
+      renderAllBooks();
+    });
+    document.getElementById('filterBranch').addEventListener('change', e => {
+      state.filterBranch = e.target.value;
+      state.filterDept = '';
+      state.pageLimit = 48;
+      populateDeptSelect();
+      renderAllBooks();
+    });
+    document.getElementById('filterDept').addEventListener('change', e => {
+      state.filterDept = e.target.value;
+      state.pageLimit = 48;
+      renderAllBooks();
+    });
+    document.getElementById('filterStage').addEventListener('change', e => {
+      state.filterStage = e.target.value;
+      state.pageLimit = 48;
+      renderAllBooks();
+    });
+    document.getElementById('filterType').addEventListener('change', e => {
+      state.filterType = e.target.value;
+      state.pageLimit = 48;
+      renderAllBooks();
+    });
+    document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+      state.filterSearch = '';
+      state.filterBranch = '';
+      state.filterDept = '';
+      state.filterStage = '';
+      state.filterType = '';
+      state.pageLimit = 48;
+      document.getElementById('filterSearch').value = '';
+      document.getElementById('filterBranch').value = '';
+      populateDeptSelect();
+      document.getElementById('filterStage').value = '';
+      document.getElementById('filterType').value = '';
+      renderAllBooks();
+    });
+    document.getElementById('viewGridBtn').addEventListener('click', () => {
+      state.layout = 'grid';
+      storage.set('vlib_layout', 'grid');
+      applyAppearance();
+      renderAllBooks();
+    });
+    document.getElementById('viewListBtn').addEventListener('click', () => {
+      state.layout = 'list';
+      storage.set('vlib_layout', 'list');
+      applyAppearance();
+      renderAllBooks();
+    });
+    document.getElementById('loadMoreBtn').addEventListener('click', () => {
+      state.pageLimit += 48;
+      renderAllBooks();
+    });
+
+    // Global delegated clicks
+    document.body.addEventListener('click', e => {
+      const nav = e.target.closest('[data-nav]');
+      if (nav) {
+        if (nav.dataset.nav === 'branches') {
+          state.drillBranch = null;
+          state.drillDept = null;
+          state.drillStage = '';
+        }
+        switchView(nav.dataset.nav);
+        return;
+      }
+      const bm = e.target.closest('[data-toggle-bookmark]');
+      if (bm) {
+        e.stopPropagation();
+        toggleBookmark(bm.dataset.toggleBookmark);
+        return;
+      }
+      const ob = e.target.closest('[data-open-book]');
+      if (ob) {
+        openBookModal(ob.dataset.openBook);
+        return;
+      }
+      const branchBtn = e.target.closest('[data-open-branch]');
+      if (branchBtn) {
+        state.drillBranch = branchBtn.dataset.openBranch;
+        state.drillDept = null;
+        state.drillStage = '';
+        switchView('branches');
+        return;
+      }
+      const deptBtn = e.target.closest('[data-open-dept]');
+      if (deptBtn) {
+        state.drillDept = deptBtn.dataset.openDept;
+        state.drillStage = '';
+        renderBranchesView();
+        return;
+      }
+      const stageBtn = e.target.closest('[data-drill-stage]');
+      if (stageBtn) {
+        state.drillStage = stageBtn.dataset.drillStage;
+        renderBranchesView();
+        return;
+      }
+      if (e.target.closest('[data-drill-reset]')) {
+        state.drillBranch = null;
+        state.drillDept = null;
+        state.drillStage = '';
+        renderBranchesView();
+        return;
+      }
+      const db = e.target.closest('[data-drill-branch]');
+      if (db) {
+        state.drillBranch = db.dataset.drillBranch;
+        state.drillDept = null;
+        state.drillStage = '';
+        renderBranchesView();
+      }
+    });
+
+    // Keyboard shortcuts
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        if (!document.getElementById('confirmModal').classList.contains('hidden')) closeConfirm();
+        else if (!document.getElementById('previewModal').classList.contains('hidden')) closeBookModal();
+        else if (!settingsModal.classList.contains('hidden')) {
+          settingsModal.classList.add('hidden');
+          settingsModal.classList.remove('flex');
+        }
+      }
+    });
+
+    // Init
+    populateBranchSelect();
+    populateDeptSelect();
+    applyAppearance();
+    updateCounts();
+    switchView('home');
+  </script>
+</body>
+</html>
